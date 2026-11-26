@@ -1,0 +1,20 @@
+#__PrivCrochet_version:1
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Start
+---
+<<bg(0)>>
+Nar: What is your name?
+    <<get_player_input "player_name">>
+Narrator: Nice to meet you, {$player_name}!
+Rei: y/n I’ll call you that, then.
+        <<jump backstory>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 840,195
+__PrivCrochet_tags: 
+title: backstory
+---
+Empty Text
+===
