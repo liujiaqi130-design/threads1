@@ -4,17 +4,629 @@ __PrivCrochet_position: 620,315
 __PrivCrochet_tags: 
 title: Start
 ---
-<<bg(0)>>
+<<declare $player_name = "">>
+<<declare $pronoun = "">>
+<<declare $pronoun_obj = "">>
+<<declare $pronoun_pos = "">>
+
+<<bg("bg_black")>>
 Nar: What is your name?
-    <<get_player_input "player_name">>
+<<get_player_input("player_name")>>
 Narrator: Nice to meet you, {$player_name}!
-Rei: y/n I’ll call you that, then.
-        <<jump backstory>>
+Rei: "[i]{$player_name}.[/i] I'll call you that, then."
+<<jump pronouns>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 840,195
+__PrivCrochet_position: 895,699
 __PrivCrochet_tags: 
-title: backstory
+title: pronouns
+---
+Nar: What are your pronouns?
+-> He
+    <<set $pronoun = "he">>
+    <<set $pronoun_obj = "him">>
+    <<set $pronoun_pos = "his">>
+    Rei: "[i]He.[/i] Noted. It suits you."
+-> She
+    <<set $pronoun = "she">>
+    <<set $pronoun_obj = "her">>
+    <<set $pronoun_pos = "her">>
+    Rei: "[i]She.[/i] Noted. It suits you."
+-> They
+    <<set $pronoun = "they">>
+    <<set $pronoun_obj = "them">>
+    <<set $pronoun_pos = "their">>
+    Rei: "[i]They.[/i] Noted. It suits you."
+
+<<jump intro>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1079,217
+__PrivCrochet_tags: 
+title: intro
+---
+<<sound("whispering_wind")>>
+[fa_center]They say the [c_red][wave]red thread[/wave][/c] connects soulmates.[delay,800]
+[fa_center]But no one talks about what happens when one [shake]pulls too hard.[/shake]
+<<jump introEllipsis>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1466,186
+__PrivCrochet_tags: 
+title: mcResponse
+---
+{$player_name}: [i]"...What was that?"[/i]
+<<jump mcIntro>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1791,740
+__PrivCrochet_tags: 
+title: mcIntro
+---
+{$player_name}: "I go by the name {$player_name}. I was a pre-med upperclassman on the edge of drowning in deadlines, studying late, surrounded by drama, and barely hanging on."
+{$player_name}: "So when they offered a way out... even just for a few days in the mountains... I said yes."
+{$player_name}: "I thought it’d be a normal trip. Just snow, friends, and a break from everything else."
+{$player_name}: "But there’s something about the snow... it covers more than just the ground."
+{$player_name}: "And once you’re [wave]buried[/wave], it’s hard to remember which way was up."
+<<jump day1>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 1285,641
+__PrivCrochet_tags: 
+title: introEllipsis
+---
+[fa_center][#B02D2A]...
+<<jump mcResponse>>
+===
+__PrivCrochet_colorID: 1
+__PrivCrochet_position: 2069,251
+__PrivCrochet_tags: 
+title: day1
+---
+<<title_card("Day 1")>>
+<<jump walkingScene>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 2411,231
+__PrivCrochet_tags: 
+title: walkingScene
+---
+<<bg("bg_mountain_road")>>
+Nar: It is a long walk down the winding road, and the cold bites through my snow jacket like tiny needles. My legs ache, and I still haven't shaken off the drowsiness from barely three hours of sleep.
+Nar: Towering Engelmann spruces line both sides of the road, their branches heavy with snow. It feels like we're trekking into some forgotten wilderness, sort of...
+
+-> ...quietly unsettling
+    {$player_name}: ...quietly unsettling
+-> ...eerily beautiful
+    {$player_name}: ...eerily beautiful
+-> ...ominously silent
+    {$player_name}: ...ominously silent
+
+<<jump continueWalkingScene>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 2718,217
+__PrivCrochet_tags: 
+title: continueWalkingScene
+---
+<<cg("cg_noel_estelle")>>
+Nar: I glance around at my friends. Noel and Estelle are busy debating life smarts, while I'm stuck suffering through sleep deprivation. All I can hear are our boots crunching against the snow as we walk along the side of the road.
+<<cg("none")>>
+
+Nar: I avert my gaze—and there he is. The quiet guy who's tagged along.
+<<cg("cg_rei")>>
+Nar: He insists on carrying my bag, even when I tell him not to.
+<<cg("none")>>
+
+Nar: He's the same guy who shows up during our trip planning session near the community park—barely part of the group, yet somehow manages to slip right into our little friend group.
+Nar: He offers us a ride and a cabin, saying it'll be "easier" that way.
+Nar: We have no real reason to say no. Still, I can't shake the thought—
+
+Nar: Why does he want to come?
+
+<<jump resortShown>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 2995,190
+__PrivCrochet_tags: 
+title: resortShown
+---
+<<bg("bg_resort")>>
+
+Rei: "We're here."
+
+Nar: He says it while looking directly at me.
+Nar: I don't even realize I'm staring back until our eyes meet.
+Nar: I quickly avert my gaze, only to find myself taking in the scenery before us.
+
+Nar: The resort stretches out in front of us, almost like something out of a storybook. Wooden cottages stand nestled among the snow, their windows glowing with warm, inviting lights.
+Nar: Behind them looms a vast, snow-covered mountain range, its towering peaks seemingly swallowing the sky.
+
+Noel: "Told you, {$player_name}. A perfect place to spend your days off snowboarding with friends. Just look at how cozy this place is!"
+
+Rei: "Fancy hearing that from you."
+
+Noel: "..."
+
+Nar: ...I don't like this.
+Nar: The atmosphere already feels strangely tense, even after the entire car ride.
+Nar: I suppose they don't get along very well...
+Nar: Actually, what am I saying? They definitely don't.
+
+<<jump toCabin>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 3213,70
+__PrivCrochet_tags: 
+title: toCabin
+---
+<<bg("cabin_routes")>>
+//
+Nar: We check in with the front and started heading toward the cabin rented by Rei. Oddly generous of him.
+Nar: The scenery during our walk provides a sense of calm—tall trees, thick snow, and distant peaks.
+//
+Noel: Okay, this is actually insane.
+Estelle: You've said that three times already.
+Noel: And I'll say it a fourth. Look at that!
+Estelle: It's snow, Noel. We've seen snow before.
+Noel: Not this much snow. It's like we're driving into a fantasy movie about Christmas.
+{$player_name}: It really is beautiful...
+Nar: I look up, watching the distant mountain peaks disappear behind a thin layer of mist.
+{$player_name}: I didn't realize the resort was built on such a perfect landmark.
+Rei: The cabin is a little farther ahead. The resort itself is spread across the other side of the mountain.
+Noel: Wait, so how big is this place?
+Rei: Pretty large. There are several slopes, depending on your experience level. Some are fairly gentle, while others are more challenging.
+Estelle: Noel, don't get any ideas.
+Noel: Why does everyone assume I'm going to do something [i]stupid[/i]?
+Estelle: ...I guess common sense isn't very common.
+Noel: That's hurtful.
+Rei: There are also a few beginner-friendly routes. We can take those first if anyone wants to get comfortable.
+{$player_name}: That sounds good. I haven't snowboarded in a while.
+Noel: Come on, it'll come back to you! Besides, we're here to have fun.
+Estelle: Some of us would also like to return home in one piece.
+Noel: You worry too much.
+Estelle: And you worry too little. We are like yin and yang, but I suppose that balances things out.
+Rei: It's better to be careful. There's no need to rush.
+<<cg("cg_rei_glance")>>
+Nar: Rei briefly shifts his gaze toward {$player_name} through the rearview mirror.[delay,500]
+Rei: We'll have plenty of time.
+
+Nar: The conversation gradually drifts elsewhere, carried along by Noel's endless commentary and Estelle's equally endless attempts to silence him.
+Nar: Despite the cold, I can't help but feel a little warmer.
+Nar: Maybe this trip really will be something to look forward to.
+
+<<cg("none")>>
+
+Nar: I'm looking forward to it.
+Nar: We continue advancing on the pavement. Soon, a small cluster of cabins comes into view between the trees.
+Noel: Oh! Is that it?
+Rei: Yes. We're almost there.
+
+Estelle: "So what do you think, {$player_name}? Think it would be a great place to take a break from everything?"
+Nar: Estelle approaches silently and walked beside me, just as she always does. Well, she's been a part of my life since we were kids.
+Nar: Some might say she is unusual—but she is a loyal friend to me in ways that most people aren’t.
+Nar: We always clicked, even if we don't look like we belong together.
+
+Nar: Rei stopped by a cabin and unlocked the door with his keys.
+<<jump insideCabin>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 3435,-49
+__PrivCrochet_tags: 
+title: reiScene1
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 3430,-51
+__PrivCrochet_tags: 
+title: insideCabin
+---
+<<bg("bg_cabin")>>
+Nar: [b]WOW!![/b] What a homey little cabin. Rei must be stupidly rich 'cause what the heck?
+Nar: I can't help but wonder how much a place like this costs. Rei must be pretty well-off to arrange something like this so casually.
+
+{$player_name}: Rei, you have this cabin all to yourself?
+
+Nar: Rei pauses for a moment, his gaze drifting toward the windows.
+
+Rei: More or less. I come here occasionally when I need some time away.
+
+{$player_name}: By yourself???
+
+Rei: Usually. It's rather quiet around here, especially outside the holiday season.
+
+Nar: His expression softens slightly as he looks around the room.
+
+Rei: I suppose I've grown fond of the place.
+
+Noel: Well, you certainly know how to pick a vacation spot.
+
+Estelle: That's one way to put it. Most of us would be lucky to afford a weekend here.
+
+Rei: It's not as expensive as it looks.
+
+Estelle: Somehow, I doubt that.
+
+Rei: You'd be surprised.
+
+Nar: He says it with a faint smile, making no attempt to elaborate.
+
+Rei: Anyway, make yourselves comfortable. There's plenty of room.
+
+<<jump settlingIn>>
+===
+__PrivCrochet_colorID: 3
+__PrivCrochet_position: 4950,36
+__PrivCrochet_tags: 
+title: reiDay1
+---
+<<bg("bg_black")>>
+<<sound("ambient_heartbeat")>>
+[fa_center][#B02D2A]Cold, silent, untouched by anything real.
+[fa_center][#B02D2A]My parents never cared.
+[fa_center][#B02D2A]They only wanted results.
+[fa_center][#B02D2A]I had to suffocate under expectations, smile through the weight, and survive through control.
+[fa_center][#B02D2A]So I learned to adapt.
+[fa_center][#B02D2A]To understand.
+[fa_center][#B02D2A]To manipulate the human mind and wear the perfect mask.
+[fa_center][#B02D2A]But all of that unraveled the moment I saw you.
+[fa_center][#B02D2A]A flicker of warmth in my eternal winter.
+[fa_center][#B02D2A]Your smile.
+[fa_center][#B02D2A]Your eyes.
+[fa_center][#B02D2A]That blissfully unaware look you wear—
+[fa_center][#B02D2A]For once, I felt calm.
+[fa_center][#B02D2A]Alive.
+[fa_center][#B02D2A]It drives me mad.
+[fa_center][#B02D2A]And yet, it drives me home.
+[fa_center][#B02D2A]Sometimes, I want to hold you in my hands forever.
+[fa_center][#B02D2A]Tie you to me in [wave]red string[/wave], never to drift away.
+[fa_center][#B02D2A]To savor you slowly, fully.
+[fa_center][#B02D2A]But that’s alright, [i]mon petit flocon[/i].
+[fa_center][#B02D2A]I won’t force you.
+[fa_center][#B02D2A]You’ll come to me willingly, eventually.
+[fa_center][#B02D2A]You always do.
+===
+__PrivCrochet_colorID: 2
+__PrivCrochet_position: 3718,264
+__PrivCrochet_tags: 
+title: settlingIn
+---
+<<declare $checked_bag = false>>
+
+<<bg("bg_cabin_bedroom")>>
+Nar: The cabin is quieter now that everyone has finished bringing their luggage inside.
+Nar: The faint sound of conversation drifts from downstairs. Noel seems to have already made himself comfortable, while Estelle is occupied with her own belongings.
+Nar: I decide to take a moment to look around.
+{$player_name}: "This place is bigger than I expected."
+Nar: I walk through the second floor, passing a few doors before reaching the shared bedroom. Two bunk beds sit against opposite walls, with enough room between them to accommodate everyone's luggage.
+{$player_name}: "So this is where we're staying..."
+Nar: I set my bag beside the lower bunk and glance around the room.
+Nar: Before I can explore any further, Noel's voice echoes from downstairs.
+Noel: "{$player_name}!"
+{$player_name}: "Huh?"
+Noel: "Are you done unpacking yet?!"
+{$player_name}: "Almost!"
+Noel: "Then hurry up! We didn't come all this way just to sit inside!"
+Estelle: "Noel, we've barely arrived."
+Noel: "Exactly! And I'm already wasting precious snowboarding time!"
+Nar: I hear him moving around downstairs, followed by the unmistakable sound of him rummaging through his things.
+{$player_name}: [i](He's really excited, isn't he?)[/i]
+Nar: I look back at my luggage. I should probably get everything ready before we head out.
+-> Check my bag first.
+    <<set $checked_bag = true>>
+    Nar: I should probably double-check to make sure everything is where I left it.
+    <<jump cabin_branchA>>
+-> Get ready for snowboarding.
+    Nar: Oh well, I can check my belongings later. Everyone's waiting downstairs.
+    <<jump cabin_branchB>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: scene3_branchA
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: scene3_branchB
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Node
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Node_2
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Node_3
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Node_4
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Node_5
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Node_6
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 620,315
+__PrivCrochet_tags: 
+title: Node_7
+---
+Empty Text
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 3976,-26
+__PrivCrochet_tags: 
+title: cabin_branchA
+---
+Nar: I crouch beside my bag and unzip the front compartment.
+Nar: At first glance, everything seems normal.
+Nar: But something catches my attention.
+{$player_name}: "...Huh?"
+Nar: I pull out a shirt.
+Nar: I could've sworn I folded it differently.
+Nar: The sleeves are tucked in more neatly than I remember, almost as if someone had taken the time to refold it.
+Nar: I look through the rest of my belongings.
+{$player_name}: "Where's my hair tie...?"
+Nar: I check the smaller compartment again.
+Nar: Nothing.
+Nar: Then I notice my lip balm sitting near the edge of the bag, even though I'm fairly certain I left it tucked away.
+{$player_name}: "That's weird..."
+Nar: Maybe I misplaced everything while unpacking.
+Nar: I hesitate before putting the shirt back.
+Nar: Footsteps approach from the hallway.
+<<cg("cg_rei_doorway")>>
+Rei: "Looking for something?"
+Nar: I turn around.
+Nar: Rei is standing near the doorway, already dressed for the cold.
+{$player_name}: "Oh, Rei. I was just checking my bag."
+Rei: "I see."
+Nar: He glances briefly at the open luggage.
+{$player_name}: "I think some of my things got mixed up."
+Rei: "Did they?"
+{$player_name}: "Yeah. I can't seem to find my hair tie."
+Nar: Rei pauses for a moment.[delay,500]
+Rei: "You were digging through it earlier, weren't you?"
+{$player_name}: "...What?"
+Rei: "Your bag. You were looking through it earlier."
+{$player_name}: "Oh. Yeah, I guess I was."
+Rei: "Then maybe you misplaced it."
+Nar: He gives a small, reassuring smile.
+Rei: "It happens. Don't worry too much about it."
+Nar: I look back down at my belongings.
+{$player_name}: "Right... Maybe."
+Rei: "Anyway, Noel's been asking about you."
+Nar: He steps aside, allowing me to pass.
+Rei: "Wouldn't want to keep him waiting."
+Nar: I zip my bag shut and stand up.
+{$player_name}: "Yeah. I'll be down in a minute."
+Rei: "Take your time."
+<<cg("none")>>
+Nar: He walks away, his footsteps gradually fading down the hallway.
+Nar: I glance at my bag one last time.
+{$player_name}: [i](Did I really just forget where I put everything?)[/i]
+Nar: Something about the conversation feels strangely familiar, though I can't quite put my finger on it.
+Nar: I shake the thought away and head downstairs.
+<<jump snowboardScene1>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 3992,507
+__PrivCrochet_tags: 
+title: cabin_branchB
+---
+Nar: I decide to leave my luggage alone for now.
+Nar: There's no point keeping everyone waiting.
+Nar: I grab my jacket, gloves, and goggles before checking that my phone is safely tucked away.
+{$player_name}: "Let's see... Jacket, gloves, goggles..."
+Nar: I check my things one last time.
+{$player_name}: "Okay, I think that's everything."
+Nar: As I leave the room, I nearly bump into Rei, who's carrying his own snowboarding equipment.
+<<cg("cg_rei_hallway")>>
+Rei: "Heading out?"
+{$player_name}: "Yeah. Noel's getting impatient."
+Rei: "That sounds like him."
+Nar: He gives a faint smile.
+Rei: "You should probably hurry. He's been talking about the slopes since we arrived."
+{$player_name}: "I noticed."
+<<cg("none")>>
+Nar: We make our way downstairs together.
+<<bg("bg_cabin_downstairs")>>
+Noel: "FINALLY!"
+Estelle: "You say that as if you've been waiting for hours."
+Noel: "I have!"
+Estelle: "It's been ten minutes."
+Noel: "Same thing."
+Nar: I laugh as Noel grabs his equipment.
+Noel: "Come on! Let's go!"
+Nar: For now, everything feels just as it should.
+<<jump snowboardScene1>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 4281,272
+__PrivCrochet_tags: 
+title: snowboardScene1
+---
+<<bg("resort_slope")>>
+
+Nar: The resort is considerably livelier than I expect.
+Nar: Families shuffle through the entrance, groups of friends gather around the equipment rentals, and the occasional burst of laughter carries across the snowy grounds.
+Nar: The whole place feels surprisingly welcoming, almost enough to make me forget how little sleep I get last night.
+
+Noel: ALRIGHT! Who's ready?
+
+Estelle: Could you lower your volume by approximately seventy-five percent?
+
+Noel: Absolutely not..!
+
+Nar: Noel flashes a sly grin, seemingly immune to Estelle's complaints. He then shoves Estelle slightly towards the downward slope, causing Estelle to nearly lose balance.
+
+Nar: I can't help but laugh. It's difficult to tell whether he's genuinely this excited or simply incapable of being quiet.
+
+{$player_name}: I guess someone's been looking forward to this.
+
+Noel: You have no idea. I've been WAITING for this moment.
+
+Estelle: Since yesterday?
+
+Nar: Estelle catches her shock and rest her hands on her hip.
+
+Noel: Since birth.
+
+Estelle: My condolences to your parents.
+
+Nar: Noel places a hand over his heart, looking thoroughly offended.
+
+Rei: Have you all rented your equipment yet?
+
+Noel: Not yet. I was actually waiting for someone to take charge.
+
+Estelle: That's a concerning way to phrase it.
+
+Rei: Then I'll help you sort it out.
+
+Nar: Rei says this rather casually, already making his way toward the rental counter.
+Nar: He's surprisingly familiar with the place, navigating the area without much hesitation.
+
+{$player_name}: Have you been here before?
+
+Rei: A couple of times.
+
+Noel: A COUPLE? You say that like you've been here twice in your entire life.
+
+Rei: Something like that.
+
+Estelle: That's an awfully vague answer.
+
+Rei: Is it?
+
+Nar: He gives her a faint smile, seemingly unbothered by the remark.
+
+Rei: Come on. We should get our equipment before the lines get any longer.
+
+<<cg("none")>>
+
+Nar: After getting fitted with our equipment, we finally make our way toward the slopes.
+Nar: The snow stretches out beneath the bright winter sky, glistening whenever the sunlight catches its surface.
+
+Noel: Okay. New rule.
+
+Estelle: I already don't like where this is going.
+
+Noel: Nobody gets to complain until we've all made at least one run.
+
+Estelle: What if I have a legitimate complaint?
+
+Noel: Especially then.
+
+{$player_name}: That doesn't sound very fair.
+
+Noel: Democracy has failed us.
+
+Rei: I think we can make an exception for legitimate complaints.
+
+Noel: You're supposed to be on my side!
+
+Rei: I wasn't aware there were sides.
+
+Estelle: There aren't. Noel just enjoys losing arguments.
+
+Nar: I let out a small laugh.
+Nar: Somehow, the four of us manage to turn even the simplest things into an argument.
+
+Rei: Have you snowboarded recently, {$player_name}?
+
+{$player_name}: Not really. It's been a while.
+
+Rei: That's alright. You don't have to keep up with anyone.
+
+Noel: Hey! I wasn't planning on leaving anyone behind.
+
+Estelle: You were literally talking about racing us five minutes ago.
+
+Noel: That was different.
+
+Rei: We can start with an easier run. There's no reason to rush.
+
+Nar: Rei adjusts one of his gloves before looking back toward the slope.
+Nar: He seems perfectly comfortable here, as though the mountain is a familiar place to him.
+
+{$player_name}: You seem pretty experienced.
+
+Rei: I've had enough practice.
+
+Noel: Oh, come on. Don't be modest. Let's see what you've got.
+
+Rei: You want me to go first?
+
+Noel: Obviously.
+
+Estelle: Please don't encourage him.
+
+Rei: I don't mind.
+
+Nar: Rei steps onto his snowboard and pushes off, moving down the slope with an ease that makes the whole thing look considerably simpler than it probably is.
+Nar: His movements are controlled and deliberate, almost effortless.
+
+Noel: ...
+
+Noel: WHAT?
+
+Estelle: There it is.
+
+Noel: Since WHEN can you do that?!
+
+Rei: For a while.
+
+Noel: That's not an answer!
+
+Nar: Rei reaches the bottom and turns back toward us, waiting patiently.
+
+Rei: Your turn.
+
+Noel: Oh, it's ON.
+
+Estelle: I suddenly regret coming here.
+
+Nar: I glance between them, unable to stop smiling.
+Nar: Maybe this trip is going to be more entertaining than I expect.
+
+<<jump snowboardingScene2>>
+```
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 4501,152
+__PrivCrochet_tags: 
+title: snowboardingScene2
 ---
 Empty Text
 ===
