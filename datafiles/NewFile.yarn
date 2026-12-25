@@ -1,6 +1,6 @@
 #__PrivCrochet_version:1
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
+__PrivCrochet_position: -11,312
 __PrivCrochet_tags: 
 title: Start
 ---
@@ -161,13 +161,13 @@ __PrivCrochet_tags:
 title: toCabin
 ---
 <<bg("cabin_routes")>>
-//
+
 Nar: We check in with the front and started heading toward the cabin rented by Rei. Oddly generous of him.
-Nar: The scenery during our walk provides a sense of calm—tall trees, thick snow, and distant peaks.
-//
-Noel: Okay, this is actually insane.
-Estelle: You've said that three times already.
-Noel: And I'll say it a fourth. Look at that!
+Nar: The scenery during our walk provides a sense of calm—tall trees, thick snow, and distant peaks—all I ever wanted ever since semester one started.
+
+Noel: Okay, this is wild.
+Estelle: Ughhh Noel, for the third time you've said it.
+Noel: And I'll say it a fourth. This is once in a lifetime!
 Estelle: It's snow, Noel. We've seen snow before.
 Noel: Not this much snow. It's like we're driving into a fantasy movie about Christmas.
 {$player_name}: It really is beautiful...
@@ -188,24 +188,23 @@ Noel: You worry too much.
 Estelle: And you worry too little. We are like yin and yang, but I suppose that balances things out.
 Rei: It's better to be careful. There's no need to rush.
 <<cg("cg_rei_glance")>>
-Nar: Rei briefly shifts his gaze toward {$player_name} through the rearview mirror.[delay,500]
 Rei: We'll have plenty of time.
 
-Nar: The conversation gradually drifts elsewhere, carried along by Noel's endless commentary and Estelle's equally endless attempts to silence him.
-Nar: Despite the cold, I can't help but feel a little warmer.
-Nar: Maybe this trip really will be something to look forward to.
+{$player_name}: Y-yeah...
+
+Nar: I can still hear Noel's endless commentary and Estelle's equally endless attempts to silence him despite the gusty flurries.
+Nar: Despite the cold, I can't help but feel a little warmer. Perhaps by them.
 
 <<cg("none")>>
 
-Nar: I'm looking forward to it.
 Nar: We continue advancing on the pavement. Soon, a small cluster of cabins comes into view between the trees.
 Noel: Oh! Is that it?
 Rei: Yes. We're almost there.
 
-Estelle: "So what do you think, {$player_name}? Think it would be a great place to take a break from everything?"
+Estelle: So, what do you think, {$player_name}? Think it would be a great place to take a break from everything?
+{$player_name}: Wha—? Oh yeah! Of course! Thanks for reaching out.
 Nar: Estelle approaches silently and walked beside me, just as she always does. Well, she's been a part of my life since we were kids.
-Nar: Some might say she is unusual—but she is a loyal friend to me in ways that most people aren’t.
-Nar: We always clicked, even if we don't look like we belong together.
+Nar: Estelle... Some might say she is a bit unusual, perhaps too stubborn at times, but she is a loyal friend to me in ways that most people aren’t.
 
 Nar: Rei stopped by a cabin and unlocked the door with his keys.
 <<jump insideCabin>>
@@ -257,7 +256,7 @@ Rei: Anyway, make yourselves comfortable. There's plenty of room.
 <<jump settlingIn>>
 ===
 __PrivCrochet_colorID: 3
-__PrivCrochet_position: 4950,36
+__PrivCrochet_position: 8233,298
 __PrivCrochet_tags: 
 title: reiDay1
 ---
@@ -288,7 +287,7 @@ title: reiDay1
 [fa_center][#B02D2A]You always do.
 ===
 __PrivCrochet_colorID: 2
-__PrivCrochet_position: 3718,264
+__PrivCrochet_position: 3718,262
 __PrivCrochet_tags: 
 title: settlingIn
 ---
@@ -320,69 +319,6 @@ Nar: I look back at my luggage. I should probably get everything ready before we
 -> Get ready for snowboarding.
     Nar: Oh well, I can check my belongings later. Everyone's waiting downstairs.
     <<jump cabin_branchB>>
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: scene3_branchA
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: scene3_branchB
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: Node
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: Node_2
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: Node_3
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: Node_4
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: Node_5
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: Node_6
----
-Empty Text
-===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 620,315
-__PrivCrochet_tags: 
-title: Node_7
----
-Empty Text
 ===
 __PrivCrochet_colorID: 0
 __PrivCrochet_position: 3976,-26
@@ -472,7 +408,7 @@ Nar: For now, everything feels just as it should.
 <<jump snowboardScene1>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 4281,272
+__PrivCrochet_position: 4325,266
 __PrivCrochet_tags: 
 title: snowboardScene1
 ---
@@ -480,7 +416,7 @@ title: snowboardScene1
 
 Nar: The resort is considerably livelier than I expect.
 Nar: Families shuffle through the entrance, groups of friends gather around the equipment rentals, and the occasional burst of laughter carries across the snowy grounds.
-Nar: The whole place feels surprisingly welcoming, almost enough to make me forget how little sleep I get last night.
+Nar: The whole place feels surprisingly welcoming, almost enough to make me forget how little sleep I got last night.
 
 Noel: ALRIGHT! Who's ready?
 
@@ -488,7 +424,7 @@ Estelle: Could you lower your volume by approximately seventy-five percent?
 
 Noel: Absolutely not..!
 
-Nar: Noel flashes a sly grin, seemingly immune to Estelle's complaints. He then shoves Estelle slightly towards the downward slope, causing Estelle to nearly lose balance.
+Nar: Noel flashes a sly grin, seemingly immune to Estelle's complaints. He then nudges Estelle toward the downward slope, causing her to stumble slightly before catching her balance.
 
 Nar: I can't help but laugh. It's difficult to tell whether he's genuinely this excited or simply incapable of being quiet.
 
@@ -498,7 +434,7 @@ Noel: You have no idea. I've been WAITING for this moment.
 
 Estelle: Since yesterday?
 
-Nar: Estelle catches her shock and rest her hands on her hip.
+Nar: Estelle catches her shock and rests her hands on her hips.
 
 Noel: Since birth.
 
@@ -510,7 +446,11 @@ Rei: Have you all rented your equipment yet?
 
 Noel: Not yet. I was actually waiting for someone to take charge.
 
-Estelle: That's a concerning way to phrase it.
+Estelle: That's a concerning way to phrase it...
+
+{$player_name}: You...forgot your snowboard, the purpose of the whole entire trip?
+
+Estelle: That's a waste of all of this swag you've got.
 
 Rei: Then I'll help you sort it out.
 
@@ -521,9 +461,9 @@ Nar: He's surprisingly familiar with the place, navigating the area without much
 
 Rei: A couple of times.
 
-Noel: A COUPLE? You say that like you've been here twice in your entire life.
+Noel: A COUPLE? You say that like you've been here your entire life.
 
-Rei: Something like that.
+Rei: Hm, something like that.
 
 Estelle: That's an awfully vague answer.
 
@@ -533,22 +473,23 @@ Nar: He gives her a faint smile, seemingly unbothered by the remark.
 
 Rei: Come on. We should get our equipment before the lines get any longer.
 
-<<cg("none")>>
 
-Nar: After getting fitted with our equipment, we finally make our way toward the slopes.
+<<bg("slope1")>>
+
+Nar: After getting fitted with our equipment, we finally make our way toward the slopes through the ski-lift
 Nar: The snow stretches out beneath the bright winter sky, glistening whenever the sunlight catches its surface.
 
 Noel: Okay. New rule.
 
 Estelle: I already don't like where this is going.
 
-Noel: Nobody gets to complain until we've all made at least one run.
+Noel: Nobody gets to leave until someone has beaten me.
 
 Estelle: What if I have a legitimate complaint?
 
 Noel: Especially then.
 
-{$player_name}: That doesn't sound very fair.
+{$player_name}: Noel! That doesn't sound very fair.
 
 Noel: Democracy has failed us.
 
@@ -594,39 +535,1313 @@ Estelle: Please don't encourage him.
 
 Rei: I don't mind.
 
+<<cg("rei_snowboard")>>
+
 Nar: Rei steps onto his snowboard and pushes off, moving down the slope with an ease that makes the whole thing look considerably simpler than it probably is.
-Nar: His movements are controlled and deliberate, almost effortless.
+Nar: His movements are controlled and deliberate, each turn flowing naturally into the next.
+Nar: He barely seems to hesitate, maintaining a steady rhythm as he makes his way down the mountain.
 
 Noel: ...
 
 Noel: WHAT?
 
-Estelle: There it is.
+Estelle: Oh, that face is priceless.
 
-Noel: Since WHEN can you do that?!
+Noel: Since WHEN can he do that?!
 
-Rei: For a while.
-
-Noel: That's not an answer!
-
-Nar: Rei reaches the bottom and turns back toward us, waiting patiently.
-
-Rei: Your turn.
+Nar: Rei reaches the bottom and makes a smooth turn, coming to a stop before looking back toward us.
+Nar: He waits for a moment, seemingly expecting the rest of us to follow.
 
 Noel: Oh, it's ON.
 
-Estelle: I suddenly regret coming here.
+Nar: Before anyone can respond, Noel pushes off after him, eager to prove that he isn't going to be outdone.
 
-Nar: I glance between them, unable to stop smiling.
-Nar: Maybe this trip is going to be more entertaining than I expect.
+Estelle: And there he goes.
+
+Nar: Estelle watches Noel disappear down the slope before letting out a quiet sigh.
+
+Estelle: I suppose I should make sure he doesn't do anything stupid.
+
+{$player_name}: You're going after him?
+
+Estelle: Someone has to.
+
+Nar: She adjusts her gloves and follows Noel down the slope, taking a more measured pace.
+
+Nar: I remain at the top for a moment, watching the three of them gradually make their way down.
+
+Nar: Rei is already waiting near the bottom. Noel is doing his best to catch up, while Estelle trails behind, seemingly much less concerned about the competition.
 
 <<jump snowboardingScene2>>
-```
 ===
-__PrivCrochet_colorID: 0
-__PrivCrochet_position: 4501,152
+__PrivCrochet_colorID: 2
+__PrivCrochet_position: 4587,219
 __PrivCrochet_tags: 
 title: snowboardingScene2
 ---
-Empty Text
+<<cg("none")>>
+<<bg("bg_slope1")>>
+Nar: I should probably catch up before they get too far ahead.
+
+Nar: Although, I haven't really mentioned how much experience I have with snowboarding.
+
+-> I've never snowboarded before.
+    <<set $snowboard_experience = "beginner">>
+
+-> I've tried it a few times, but I'm still learning.
+    <<set $snowboard_experience = "intermediate">>
+
+-> I've been snowboarding for a while.
+    <<set $snowboard_experience = "experienced">>
+
+<<if $snowboard_experience == "beginner">>
+    <<jump snowboardingScene3(1)>>
+<<elseif $snowboard_experience == "intermediate">>
+    <<jump snowboardingScene3(2)>>
+<<else>>
+    <<jump snowboardingScene3(2)>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 5027,-103
+__PrivCrochet_tags: 
+title: snowboardingScene3(1)
+---
+{$player_name}: Honestly, my snowboarding skills are still pretty bad.
+
+Nar: I take a moment to adjust my stance before cautiously pushing off.
+
+Nar: For the first few seconds, things seem to be going surprisingly well.
+
+Nar: I manage to glide forward, keeping my balance as I make my way down the gentle slope.
+
+{$player_name}: Oh! Wait, I'm actually doing—
+
+Nar: My board suddenly catches an edge.
+
+{$player_name}: WHOA—
+
+Nar: Before I can finish my sentence, my balance disappears entirely.
+
+Nar: I tip forward, landing face-first into the soft snow with a rather undignified fwump.
+
+Nar: My snowboard slides to a stop behind me, leaving both my legs awkwardly kicked up in the air.
+
+Nar: For a brief moment, I remain completely motionless, half-buried in the snow.
+
+{$player_name}: ...
+
+{$player_name}: I think I'm stuck.
+
+Nar: A few seconds pass. Disheveled, I stare at the dent I've managed to make in the snow, still sprawled across the slope. My snowboard lies awkwardly beside me.
+
+Nar: I let out a long, defeated sigh before looking up.
+
+Nar: A familiar figure stands a short distance away, watching me.
+
+Nar: Rei.
+
+Nar: He's been standing there for who knows how long, his snowboard tucked beneath one arm. His expression is difficult to read, though there's something faintly amused about the way he's looking at me.
+
+Nar: ...Is he enjoying this?
+
+Nar: I scoff quietly and push myself upright, brushing the snow from my jacket.
+
+Rei: Are you alright, mon flocon?
+
+<<cg("cg_rei_stare")>>
+Nar: Before I can respond, Rei approaches and stops directly in front of me.
+
+{$player_name}: Hehe... I think I'm alright. Just a little rusty.
+
+Rei: It's been a while, hasn't it?
+
+Rei: I noticed you were having some trouble getting down the trail.
+
+Mar: *Oh.* So he was watching.
+
+{$player_name}: Yeah. I'm still trying to remember how everything works.
+
+Rei: There's no need to rush.
+
+Rei: You don't have to keep up with everyone else.
+
+Nar: He extends a gloved hand toward me.
+
+Rei: Here. Let me help.
+
+Nar: I take his hand, and he pulls me up with a steady motion.
+
+Nar: My legs wobble slightly as I regain my balance. Rei immediately steadies me with his other hand.
+
+Rei: Easy.
+
+Nar: He glances down at my snowboard before looking back at me.
+
+Rei: Does anything hurt?
+
+{$player_name}: No, no. I'm fine!
+
+Rei: Good.
+
+Nar: He brushes a few loose clumps of snow from my scarf, taking his time as though there's no reason to hurry.
+
+Nar: Unlike Noel, who seems determined to conquer the entire mountain in one afternoon, Rei doesn't appear to be in any particular rush.
+
+<<cg("none")>>
+
+Rei: How does that feel?
+
+{$player_name}: Better, I think...
+
+Rei: Then take your time.
+
+Nar: He gives me a small, reassuring pat on the shoulder before stepping a little farther down the slope.
+
+Rei: Come on. I'll stay with you.
+
+Nar: Wait.
+
+Nar: *Mon flocon?*
+
+Nar: What did he just call me?
+
+Nar: I barely have time to dwell on it before Rei gestures for me to follow.
+
+{$player_name}: R-Right!
+
+Nar: I reluctantly position my board and begin making my way down the slope.
+
+Nar: Slowly. Very slowly.
+
+Nar: I shift my weight to one side, attempting to remember the movements I used to make so naturally.
+
+{$player_name}: Okay... I think I've got it—
+
+Nar: My board catches an uneven patch of snow.
+
+{$player_name}: W-WOAH, WOAH, WOAH—!
+
+Nar: My balance disappears almost immediately.
+
+Nar: Before I can repeat my previous performance, a pair of gloved hands catches my arms.
+
+Rei: There, there.
+
+Nar: Rei steadies me, his grip firm enough to keep me upright without pulling me off balance.
+
+Rei: You're leaning too far back.
+
+{$player_name}: I am?
+
+Rei: A little. You're anticipating the fall before it even happens.
+
+Nar: He looks down at my feet, then back at me.
+
+Rei: Try looking where you want to go instead of staring at your board.
+
+{$player_name}: That's easier said than done...
+
+Rei: I know.
+
+Nar: There's a faint smile on his face.
+
+Rei: But you'll get there.
+
+Nar: He takes a moment to check that my footing is secure before slowly releasing my arms.
+
+Rei: Ready?
+
+{$player_name}: I suppose...
+
+Rei: Good. Follow my movements.
+
+Nar: He positions himself just ahead of me, demonstrating a small turn with practiced ease.
+
+Nar: I imitate him, clumsily shifting my weight from one edge of the board to the other.
+
+Rei: That's it. A little more pressure on your front foot.
+
+Nar: I follow his instructions.
+
+Nar: This time, my board turns without sending me tumbling into the snow.
+
+{$player_name}: Oh!
+
+Rei: See?
+
+Nar: His expression brightens ever so slightly.
+
+Rei: You managed it.
+
+{$player_name}: I did!
+
+Nar: For some reason, his quiet approval makes the little achievement feel much more rewarding than it should.
+
+Rei: Again?
+
+{$player_name}: Again.
+
+Nar: And so, we continue down the slope.
+
+Nar: Every few seconds, Rei glances over to make sure I'm still following. He adjusts his pace whenever I fall behind, never once seeming impatient.
+
+Nar: The cool mountain breeze brushes against my cheeks, but I find myself paying less attention to the cold.
+
+Nar: There's something strangely comforting about having someone guide me like this.
+
+Nar: Although...
+
+Nar: I can't quite explain why my face feels warmer than it should.
+<<jump snowboardingScene3(3)>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 4829,513
+__PrivCrochet_tags: 
+title: snowboardingScene3(2)
+---
+Nar: I begin my descent down the slope, managing a relatively clean carve. Okay! Perhaps there's still a little talent left in me after all. I thought my body would've given up on me by now.
+
+Nar: As I reach the bottom of the slope, I lean forward to unfasten my back foot from the binding.
+
+Nar: Hm? Was that Noel I just saw?
+
+<<bg("bg_slope2")>>
+Noel: Yo, whitehead.
+
+Nar: Noel casually throws an arm over Rei's shoulder.
+
+Nar: Rei's posture stiffens almost imperceptibly.
+
+Rei: ...
+
+Noel: Rei.
+
+Rei: Yes?
+
+Noel: How about another run? You and me.
+
+Rei: A race?
+
+Noel: Unless you're chickening out?
+
+Nar: Noel flashes him a mischievous grin, clearly hoping to get a reaction.
+
+Rei: Is that so?
+
+Estelle: Noel, you literally fell over on the first slope.
+
+Nar: Estelle approaches them, carrying her snowboard under one arm. Her expression suggests she's already regretting coming along.
+
+Noel: Nuh-uh-uh! That was a warm-up!
+
+Estelle: You were sitting in the snow for five minutes.
+
+Noel: Tactical recovery.
+
+Rei: ...
+
+Rei: I don't mind.
+
+Nar: Rei adjusts the cuff of his glove, looking toward the higher slopes.
+
+Rei: Though, I can't promise I'll go easy on you.
+
+Nar: He turns back toward Noel with a polite smile.
+
+Nar: It's a subtle expression, almost courteous. Yet something about it makes me wonder whether he's actually taking the challenge seriously.
+
+Noel: Now we're talking!
+
+Nar: Noel's grin widens, seemingly delighted to have found someone willing to entertain his antics.
+
+Estelle: I genuinely don't understand where he gets all that energy.
+
+{$player_name}: I think they're having fun.
+
+Estelle: Unfortunately, that's exactly what I'm worried about.
+
+Nar: Rei gives us a brief wave before following Noel toward the starting point.
+
+Noel: Try to keep up, old man!
+
+Rei: I'm fairly certain you're younger than me.
+
+Noel: DETAILS!
+
+Nar: Their voices gradually disappear into the distance.
+
+Nar: I watch as they make their way toward the starting line.
+
+Estelle: Well. That should be interesting.
+
+{$player_name}: You don't think Noel can win?
+
+Estelle: I think Noel is perfectly capable of winning.
+
+Estelle: I'm just not sure he understands what he's getting himself into.
+
+Nar: She gives a small shrug before turning toward the nearby benches.
+
+Estelle: Come on. Let's sit down to watch him embarrass himself.
+
+<<jump snowboardingScene3(4)>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 5777,529
+__PrivCrochet_tags: 
+title: snowboardingScene4
+---
+Noel: I'M BACK!
+
+Estelle: Ughh...
+
+Noel: You know, I could really use some appreciation around here.
+
+Nar: Noel drops into the seat across from us and sets his rented snowboard against the table, looking thoroughly pleased with himself. His cheeks are flushed from the cold, and he seems almost too energetic for someone who has just spent the last several minutes racing down a mountain.
+
+{$player_name}: You look pretty proud of yourself.
+
+Noel: As I should be. That was an incredible performance.
+
+Estelle: You fell twice.
+
+Noel: Those were strategic adjustments.
+
+Estelle: And you landed on your face.
+
+Noel: A strategic adjustment to the snow.
+
+Nar: I snort, unable to hold back a laugh. Noel glances at me triumphantly, as though he's finally found someone willing to appreciate his talent.
+
+Noel: See? At least someone gets it.
+
+Estelle: Unfortunately, I do.
+
+Nar: Rei follows shortly afterward, carrying a few hot drinks. Unlike Noel, he looks hardly out of breath. He sets them down on the table before taking the empty seat beside us.
+
+Rei: Here. I thought you might want something warm.
+
+{$player_name}: Ohh it's hot chocolate, thank you, Rei!
+
+Rei: Of course.
+
+Nar: I wrap both hands around the cup, letting its warmth seep into my fingers.
+
+Noel: Did you get anything for me?
+
+Rei: They're on the table.
+
+Noel: You're a lifesaver.
+
+Estelle: How unfortunate that we're all responsible for keeping you alive.
+
+Noel: I feel so appreciated.
+
+Rei: You should. We're making quite an effort.
+
+Noel: Wow. Betrayal from both sides.
+
+Nar: Rei takes a seat, seemingly unfazed by Noel's complaints. There's a faint smile on his face as he reaches for his own drink.
+
+Nar: It's strangely easy to fall into moments like this. Noel fills every silence he can find, Estelle makes sure he never gets too comfortable, and Rei occasionally adds just enough to keep the conversation going.
+
+Nar: Somehow, it works.
+
+Noel: Anyway, you guys missed the best part.
+
+Estelle: We watched the entire thing.
+
+Noel: You watched the race. You didn't experience the race.
+
+{$player_name}: Is there a difference?
+
+Noel: A massive one. You see, there's a lot more to snowboarding than just going downhill.
+
+Estelle: Apparently, there's also a lot more to it than actually winning.
+
+Noel: Can you let me finish?
+
+Nar: Noel leans forward, gesturing animatedly as he begins recounting his version of the race. With every retelling, the details become a little more elaborate.
+
+Noel: So… as I encountered this narrow path while I took the short cut, I shifted my balance so that I cut through the trees. Then, I jumped onto this ramp and flew into the sky, leaving Rei so many…so many feet behind!
+
+Nar: He spreads his arms to demonstrate just how far he supposedly flew, nearly knocking over his drink in the process.
+
+Estelle: He won, retard.
+
+Noel: Dude, cut me some slack.
+
+{$player_name}: I think you might've left out the part where Rei caught up to you.
+
+Noel: That's not important to the story.
+
+Rei: I wouldn't say that.
+
+Nar: Rei takes another sip of his drink, his expression almost perfectly neutral.
+
+Noel: Oh, come on. You're supposed to be humble about it.
+
+Rei: I am.
+
+Noel: That's not what humble means!
+
+Estelle: I think he's doing a pretty good job of letting you embarrass yourself.
+
+Nar: I laugh again, while Noel sinks back into his seat with an exaggerated sigh.
+
+Noel: I can't believe I came back here expecting support.
+
+Rei: Noel's fast, not fast enough.
+
+Nar: He says it so casually that it takes me a moment to register the remark. Estelle lets out a quiet laugh, and even Rei's expression shifts into something faintly amused.
+
+Noel: You know what? Rematch. Tomorrow.
+
+Rei: If you want.
+
+Noel: Don't sound so confident.
+
+Rei: I'm not.
+
+Estelle: You really are making this too easy for him.
+
+Nar: Noel looks between the two of them, apparently realizing that neither is going to take his side. He turns to me instead.
+
+Noel: {$player_name}?
+
+{$player_name}: What?
+
+Noel: You're on my team, right?
+
+Nar: I glance at Rei, then at Estelle, both of whom seem rather entertained by the situation.
+
+{$player_name}: I'll think about it.
+ 
+Noel: That's not an answer!
+<<endif>>
+<<jump recap>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 5410,-126
+__PrivCrochet_tags: 
+title: snowboardingScene3(3)
+---
+<<bg("bg_slope3")>>
+Nar: The two of us make our way toward a less crowded section of the mountain.
+
+Nar: Unlike the main slopes, this area is relatively quiet. A few snowboarders pass by occasionally, but most of the trail remains empty.
+
+Rei: This should be better.
+
+{$player_name}: It's certainly less intimidating.
+
+Rei: That's the idea.
+
+Nar: He places his snowboard on the snow and turns toward me.
+
+Rei: Before anything else, let's work on your stance.
+
+Nar: He demonstrates, positioning his feet and bending his knees slightly.
+
+Rei: Keep your knees relaxed. Don't lock them.
+
+{$player_name}: Like this?
+
+Rei: A little more.
+
+Nar: I adjust my position.
+
+Rei: Better.
+
+Nar: Rei circles around me, examining my posture.
+
+Rei: Your weight is too far back. You're relying on your heels whenever you feel unsteady.
+
+{$player_name}: Is that bad?
+
+Rei: It makes it harder to control your direction.
+
+Nar: He gestures toward my front foot.
+
+Rei: Try distributing your weight more evenly. You're hiding, that's what makes you fall.
+
+Nar: He moves a few steps away and steps on his own snowboard binding, positioning himself on his board.
+
+Rei: Watch carefully.
+
+Nar: With a small push, Rei glides forward.
+
+Nar: His movements are almost effortless.
+
+Nar: He makes a gradual turn, shifting his weight with remarkable precision before slowing down and stopping several meters away, facing my direction.
+
+Nar: Wow... he hasn't even lost his balance.
+
+{$player_name}: ...
+
+{$player_name}: That's so cool.
+
+Rei: It's mostly practice.
+
+{$player_name}: Mostly?
+
+Rei: And a little patience.
+
+Nar: He returns to my side.
+
+Rei: Your turn.
+
+Nar: I take a breath before pushing off.
+
+Nar: I follow his instructions, shifting my weight forward. Holy---!! I'm going down too fast!!
+
+Rei: There--
+
+<<cg("cg_rei_catch")>>
+Nar: He catches my shoulders and steadies me.
+
+Rei: You learn quickly.
+
+{$player_name}: I did?
+Rei: You did.
+
+Rei: Since you are going down fast, that means you learned to shift your weight onto your front foot.
+
+Nar: A faint smile crosses his face and he gives me an approving nod.
+
+Rei: See? You're getting the hang of it.
+
+Nar: I glance toward him, still a little surprised.
+
+<<cg("none")>>
+{$player_name}: How long did it take you to get this good?
+
+Rei: ...
+
+Nar: He looks down at his snowboard.
+
+Rei: Quite a while.
+
+{$player_name}: Did you start when you were little?
+
+Rei: When I was a teenager, yes.
+
+Nar: He adjusts one of his bindings.
+
+{$player_name}: Oh! So you've been doing this for years?
+
+Rei: More or less.
+
+Nar: He says it casually, as though it's an insignificant detail.
+
+Rei: They had a rather particular idea of how I should spend my time.
+
+{$player_name}: What do you mean?
+
+Rei: It's my parents. Lessons. Competitions. Training schedules.
+
+Rei: There was always something I was expected to improve on.
+
+Nar: He gives a small shrug.
+
+Rei: I suppose they wanted me to become well-rounded.
+
+{$player_name}: That sounds exhausting.
+
+Rei: It could be.
+
+Nar: For a moment, his expression becomes distant.
+
+Rei: At first, I didn't particularly enjoy it.
+
+{$player_name}: Really? You?
+
+Rei: What makes that so surprising?
+
+{$player_name}: I don't know. You seem like you were born knowing how to snowboard.
+
+Nar: A quiet chuckle escapes him.
+
+Rei: I assure you, I wasn't.
+
+Rei: I fell quite often when I started.
+
+{$player_name}: Now I feel better about myself.
+
+Rei: You shouldn't. I was considerably worse.
+
+Nar: He looks toward the mountains.
+
+Rei: Eventually, though, I started enjoying it.
+
+{$player_name}: What changed?
+
+Rei: I'm not entirely sure.
+
+Nar: He pauses, watching a distant snowboarder make their way down the slope.
+
+Rei: I think I began to appreciate having something that required my full attention.
+
+Rei: When you're on the mountain, there's very little room to think about anything else.
+
+Rei: You pay attention to the snow, the slope, your balance... everything happening right in front of you.
+
+Nar: His gaze follows the distant figure until they disappear behind the trees.
+
+Rei: It's quiet.
+
+Rei: I like that.
+
+{$player_name}: So snowboarding became your own thing?
+
+Rei: Something like that.
+
+Nar: He looks back at me.
+
+Rei: What about you?
+
+{$player_name}: Me?
+
+Rei: You mentioned you used to snowboard more often.
+
+{$player_name}: Yeah. I used to go with my family sometimes.
+
+{$player_name}: I guess I just stopped after a while.
+
+Rei: Then perhaps it's time to pick it up again.
+
+{$player_name}: Maybe.
+
+Rei: You don't have to become particularly good at it.
+
+Rei: It's enough to enjoy yourself.
+
+Nar: He says it with such certainty that I find myself nodding.
+
+Nar: For someone who seems so accomplished at everything, it's a surprisingly simple way of looking at things.
+
+Rei: Ready for another attempt?
+
+{$player_name}: You're not going to let me rest, are you?
+
+Rei: I thought you wanted to improve.
+
+{$player_name}: I do!
+
+Rei: Then let's try again.
+
+Nar: He takes his position beside me, waiting until I'm ready.
+
+Nar: And once again, we make our way down the mountain together.
+
+<<endif>>
+<<jump recap>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 5333,524
+__PrivCrochet_tags: 
+title: snowboardingScene3(4)
+---
+{$player_name}: Whoa...
+
+Estelle: Hm?
+
+{$player_name}: Rei's actually really good.
+
+Estelle: You're only noticing that now?
+
+{$player_name}: I mean, I knew he could snowboard, but I didn't expect him to be THAT good.
+
+Estelle: You know...
+
+<<cg("estelle_stare")>>
+
+{$player_name}: Hm?
+
+Estelle: I'm glad we came.
+
+Nar: I glance at her.
+
+Estelle: It's been a while since we've all done something like this.
+
+{$player_name}: Yeah. It has... Although, I can't say I would've survived the semester without this desperate attempt to bring my final grade up to a C.
+
+Nar: Estelle lets out an audible chuckle.
+
+Estelle: A C? That's a pretty ambitious goal.
+
+{$player_name}: Excuse me?
+
+Estelle: I'm just saying. You've got a long way to go.
+
+{$player_name}: Wow. And here I thought I could count on my academically gifted best friend for encouragement.
+
+Estelle: You can. I've already given you my notes.
+
+{$player_name}: Exactly! And I appreciate that very much.
+
+Estelle: You say that now. Wait until I start charging you.
+
+Nar: I laugh, leaning back against the bench.
+
+Nar: Estelle has always been a pretty competent student. Somehow, she's also become the unofficial supplier of study notes for the rest of us.
+
+Nar: I still don't understand how she manages to keep up with her own assignments while somehow finding the time to save everyone else's grades.
+
+{$player_name}: Seriously, though. Thanks for helping me out.
+
+Nar: Estelle glances over, her expression softening a little.
+
+Estelle: Don't mention it. Just try not to make me regret it.
+
+{$player_name}: No promises.
+
+Nar: She shakes her head, though the faint smile on her face suggests she isn't particularly bothered.
+
+Estelle: We should do it again sometime. Before everyone gets too busy.
+
+{$player_name}: Definitely.
+
+Nar: She gives my shoulder a gentle nudge.
+
+Estelle: And next time, maybe we can go somewhere without Noel trying to turn everything into a competition.
+
+{$player_name}: You know that's never happening.
+
+Estelle: Unfortunately, I'm aware.
+
+Nar: She shifts closer, resting her head against my shoulder.
+
+Nar: When I turn to look at her, I find her already looking back at me. Her metallic-brown eyes catch the winter sunlight, and for a moment, neither of us says anything.
+
+Estelle: What?
+
+{$player_name}: Nothing.
+
+Estelle: You're staring.
+
+{$player_name}: Am not.
+
+Estelle: Sure.
+
+Nar: I laugh, and she gives my shoulder another gentle nudge before settling comfortably beside me.
+
+Nar: I bite my lips slightly.
+
+{$player_name}: Y'know... It's easy to forget how long we've known each other. How many little moments like this we've shared, and how many conversations we've had that never really needed an ending.
+
+Estelle: I don't think either of us needs to say much more.
+
+<<cg("none")>>
+Nar: Our attention returning to the two figures returning back to the starting point through the ski lift.
+<<jump snowboardingScene4>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 6131,203
+__PrivCrochet_tags: 
+title: recap
+---
+Nar: Later that afternoon, we spend some time exploring the little resort. There are souvenir shops tucked between restaurants and rental stores, their windows decorated with miniature wooden cabins, snow globes, and little snowmen wearing knitted scarves. It reminds me of the small winter markets back near our university, although those usually have more people wandering around and considerably less snow piled up along the walkways.
+
+Nar: We eventually settle on lunch at a little café nearby. Nothing particularly fancy—just sandwiches and hot tea, though the prices are a little painful considering my current budget. I probably should've expected that from a resort, but somehow I always underestimate how expensive everything is going to be.
+
+Nar: Noel, naturally, seems to have no problem with the cost of my meal. He keeps reaching over to steal bites from my plate whenever I'm not paying attention, occasionally pretending he has no idea what I'm talking about when I catch him.
+
+Noel: What? I'm just making sure yours tastes good.
+
+Nar: You have your own.
+
+Noel: And yours tastes better.
+
+Nar: He winks... yikes.
+
+Estelle: Hmm...That's because you keep stealing hers instead of eating your own.
+
+Noel: Sharing is caring, Estelle.
+
+Estelle: That's not what sharing means.
+
+Noel: You're awfully invested in my lunch habits.
+
+Estelle: I'm invested in making sure you don't finish hers before she gets to eat.
+
+Nar: I can't help laughing. Those two are surprisingly comfortable around each other, despite how differently they approach just about everything. Noel is the sort of person who can turn practically any situation into a joke, while Estelle prefers to think things through before entertaining his nonsense. Well, most of the time.
+
+Nar: Estelle and I have known each other long before university. We've been friends since childhood, and even after ending up at the same university, she's remained one of the few people I can spend hours with without feeling the need to fill every silence. We're both upperclassmen now, majoring in medicine, though I occasionally feel like Estelle is always one step ahead of me. She's constantly sharing her notes, explaining things I don't understand, and giving me impromptu lessons before exams. And I appreciate her so much for that! No, seriously.
+
+Nar: She's always been rather particular about certain things, especially when she thinks something doesn't make sense. But I know better than to take all her objections seriously, considering the kind of family situation she comes from... I suppose she's learned to be a little more cautious about people and their intentions. More often than not, she'll complain about an idea, explain exactly why it's impractical, and then quietly help me with it anyway.
+
+Nar: Noel is a little different. He joins our circle later on, but it doesn't take him long to get comfortable with us. He has a talent for making himself at home wherever he goes, sometimes a little too much for his own good. He's always finding some excuse to tease us or get involved in whatever we're doing. Still, it's hard not to appreciate having someone around who can make even an ordinary afternoon entertaining.
+
+Nar: Rei, on the other hand, steps away for a little while to speak with one of the resort workers. An older woman seems to recognize him, judging by the warmth of her greeting. They exchange a few words before she gestures toward one of the nearby buildings, and Rei follows her for a short distance.
+
+Nar: I find myself wondering how often he comes here. He seems surprisingly familiar with the place, although I suppose that isn't too strange considering he's arranged the trip in the first place.
+
+Nar: I first get to know Rei through a university-related event involving students from several different schools. We cross paths again later, after I start attending university myself, where he's working as a psychology research assistant under one of our professors. He's a little older than us and seems to have settled into university life rather comfortably. Though I must admit, he's quite a bit out of our league, considering he's practically a student instructor and all...
+
+Nar: Most of my interactions with him are rather brief. He's always polite, composed, and seemingly occupied with something or another. Even when we talk outside of anything academic, I rarely see him act particularly carefree.
+
+Nar: Which is why I'm a little curious about what he's like outside that familiar environment. Surely there's more to him than research papers, psychology books, and that ever-present look of knowing exactly what he's doing.
+
+Noel: Hey. Look at this.
+
+Nar: Noel stops in front of a souvenir display, holding up a rather ridiculous reindeer hat. It has little antlers sticking out from the top and a bright red nose sewn onto the front. Honestly, it looks more like something you'd find at a Christmas party than a ski resort.
+
+Estelle: You're not seriously considering buying that.
+
+Noel: Why not? It's perfect.
+
+Estelle: Perfect for what?
+
+Noel: For Rei, obviously.
+
+Nar: He turns the hat around, examining it from every angle before looking between Estelle and me with an increasingly mischievous expression.
+
+Noel: Imagine him wearing this. Just imagine it.
+
+Estelle: ...
+
+Nar: Estelle stares at the hat for a moment. I can practically see her considering the possibility, weighing the entertainment value against whatever little sense of responsibility she has left.
+
+Estelle: Actually, that might be worth the money.
+
+Noel: See? You get it.
+
+Estelle: I didn't say I'd pay for it.
+
+Noel: Nobody asked you to.
+
+Nar: I think I'm already sold on the idea. Rei is usually so put-together, always speaking in that calm, measured way of his. Even when Noel tries to get a reaction out of him, he rarely seems particularly bothered. Seeing him in something so utterly ridiculous would be a nice change of pace.
+
+Nar: I'd really like to see that side of him. The thought alone is enough to make me smile.
+
+Nar: We end up buying it. Noel insists on carrying the hat himself, apparently treating it like some kind of important mission. Estelle, meanwhile, seems perfectly content to let him handle the theatrics, although I catch her glancing at the hat more than once.
+
+Nar: By the time Rei returns, Noel has already hidden it behind his back. Estelle stands beside him, looking suspiciously innocent. I'm not sure either of them is particularly convincing.
+
+Rei: Is something going on?
+
+Noel: Nothing at all. We just got you a little souvenir.
+
+Rei: For me?
+
+Noel: A little token of our appreciation. Go on.
+
+Nar: Noel finally reveals the hat, holding it out with an exaggeratedly grand gesture.
+
+Noel: A gift from all of us. You have to try it.
+
+Rei: ...A reindeer?
+
+Estelle: A very distinguished one, apparently.
+
+Rei: I see. And what exactly am I supposed to do with this?
+
+Noel: Wear it, obviously.
+
+Rei: How could I have missed that?
+
+Nar: Rei looks at the hat for a moment, then at the three of us. I expect him to politely decline, or at least give us one of those faint, amused smiles before finding an excuse to avoid wearing it.
+
+Rei: Well, I wouldn't want to disappoint my generous benefactors.
+
+Nar: To my surprise, he actually puts it on.
+
+Noel: HA! I knew you'd wear it!
+
+Estelle: It suits you.
+
+Rei: Does it?
+
+Estelle: Quite a convincing reindeer.
+
+Noel: That's the spirit! Give us a smile, Rudolph.
+
+Rei: I'm afraid I wasn't aware that was part of the arrangement.
+
+Nar: He adjusts one of the little antlers, looking perfectly composed despite the ridiculous red nose sitting just above his forehead. Somehow, that makes it even funnier.
+
+Nar: I can't stop myself from laughing. Rei glances over at me, and for a moment, I wonder whether he's finally decided he's had enough of our teasing.
+
+Rei: Am I that amusing?
+
+Nar: A little.
+
+Rei: I'll take that as a compliment, then.
+
+Nar: He says it so casually that I almost laugh again. It's strange seeing him like this. Most of the time, I know Rei as the psychology research assistant who always seems to have everything under control. I suppose I've gotten used to seeing him in that particular light.
+
+Nar: But here he is, standing in the middle of a resort with a ridiculous reindeer hat on his head, entertaining our nonsense without much complaint. It makes me wonder what else I haven't gotten to see.
+
+Nar: Maybe this trip will give me the chance to find out.
+
+Nar: Still, I can't help wondering why he's gone through the trouble of arranging everything and inviting himself along with us in the first place. He certainly doesn't seem short of people to spend his time with. And considering how busy he usually appears to be, I wouldn't blame him for spending his winter break elsewhere.
+
+Nar: Then again, perhaps I'm overthinking it.
+
+Nar: For now, I'm just glad he seems to be having fun. It's nice seeing everyone together like this, without worrying about university assignments, deadlines, or whatever else we'll have to deal with once the break is over.
+
+Rei: Something on your mind?
+
+Nar: Hm? Oh, nothing.
+
+Rei: Is that so?
+
+Nar: He gives me a small smile, the reindeer antlers bobbing slightly as he turns away.
+
+Nar: ...I really don't think I'm going to get used to that hat.
+
+<<jump cabinScene>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 7676,305
+__PrivCrochet_tags: 
+title: secretRei
+---
+`<<bg("cabin_hallway_night")>>`
+Nar: ...I can barely sleep. Maybe it's my disrupted sleep schedule finally catching up with me. My throat feels dry. Perhaps I should go get some water?
+
+Nar: Wow, it's the first time I wake up somewhere unfamiliar. The unfamiliar ceiling, the faint glow of the bedside lamp, and the sound of the wind outside the window slowly bring me back to my senses.
+
+Nar: Okay. My throat really does feel dry.
+
+Nar: I push the blanket aside and quietly step out of bed, careful not to wake Estelle beside me.
+
+Nar: The hallway is dark, save for the dim light coming from downstairs.
+
+Nar: Huh?
+
+Nar: I thought everyone had already gone to sleep.
+
+`<<bg("bg_cabin_hallway")>>`
+
+Nar: As I descend the stairs, I notice someone sitting on the couch.
+
+{$player_name}: Rei?
+
+Nar: He's leaning forward, his elbows resting on his knees and his hands cupping his face. A glass of water sits on the coffee table, beside a small container of medication. He looks rather disheveled and exhausted.
+
+Nar: He doesn't seem to notice me...
+
+{$player_name}: ...Rei?
+
+Nar: He finally looks up at me.
+
+Rei: {$player_name}?
+
+Nar: He sounds a little surprised.
+
+Rei: You're not supposed to be up this late.
+
+{$player_name}: I was just getting some water.
+
+Rei: I see.
+
+Nar: He glances at the glass on the table, then back at me.
+
+Rei: Couldn't sleep?
+
+{$player_name}: I could ask you the same thing. Why aren't you sleeping?
+
+Nar: He remains silent for a while before finally mumbling.
+
+Rei: Fair enough.
+
+Nar: Rei gets up, approaches the kitchen, grabs a glass, and fills it with water. The refrigerator hums softly in the background.
+
+Nar: My eyes narrow.
+
+{$player_name}: What are you doing down here?
+
+Rei: Nothing in particular.
+
+{$player_name}: You don't look like you're doing nothing.
+
+Rei: I... suppose I was thinking... about something.
+
+{$player_name}: About what?
+
+Rei: Today.
+
+Nar: He returns to the couch and places his glass of water on the table. He leaves a space beside him, inviting me to sit.
+
+Rei: Here you are. I was just thinking that it was a good day.
+
+Nar: I frown at the slight strain in Rei's voice. I sit down beside him and look at my knees, a little surprised by his invitation. My mind, however, keeps wandering back to the medication on the table.
+
+[i]What was it?[/i]
+
+{$player_name}: Rei... y'know, your voice sounds a little strained.
+
+Rei: Not strained. Just...
+
+Nar: He seems to search for the right words.
+
+Rei: It was nice seeing everyone enjoy themselves.
+
+{$player_name}: Even Noel?
+
+Rei: Especially Noel. He was rather determined to make a spectacle of himself.
+
+{$player_name}: That's just how he is.
+
+Nar: I finally pick up the glass and take a few generous gulps of water.
+
+Nar: He must notice how thirsty I am, because his voice softens slightly.
+
+Rei: I'm aware. He's quite famous at my hall. Rather sociable, isn't he? Although I suspect his academic reputation isn't quite as impressive as his social one.
+
+Nar: He is?...
+
+{$player_name}: Ahem... You had fun too, right?
+
+Rei: I did.
+
+{$player_name}: You barely looked like you were trying during that race.
+
+Rei: Was I supposed to in that scenario?
+
+{$player_name}: No, no, but Noel looked like he was fighting for his life trying to get down that black diamond.
+
+Rei: His body control is acceptable. He'll recover eventually.
+
+Nar: I let out a quiet laugh.
+
+Nar: Rei's expression softens slightly as he leans toward me, though I barely notice.
+
+Rei: You did well today, too.
+
+{$player_name}: I literally caught an edge the second I started sliding... My wrists still hurt.
+
+Rei: They probably will for a while.
+
+{$player_name}: You don't have to agree so quickly...
+
+Rei: Hm? Would you prefer I lie?
+
+{$player_name}: A little encouragement wouldn't hurt.
+
+Rei: Then you did [i]wonderfully[/i].
+
+{$player_name}: Now that sounded incredibly forced.
+
+Rei: I'm sorry. I'll practice.
+
+Nar: I shake my head, smiling.
+
+Nar: For a while, neither of us says anything. I fidget nervously, trying to think of something to talk about.
+
+{$player_name}: Rei... why did you decide to come? I mean, you aren't really in the same social circle as us, and you seem like you wouldn't have the time to.
+
+Rei: I see. So I'm not particularly interesting company?
+
+{$player_name}: I-I didn't mean it that way!
+
+Nar: He lets out a quiet chuckle before looking toward the fireplace.
+
+Rei: I simply thought it would be a pleasant change of scenery. I've spent quite enough time around the research lab lately. Besides, I'm rather curious to see how the trip turns out.
+
+{$player_name}: Curious?
+
+Rei: I'm glad you came.
+
+Nar: I look over at him.
+
+{$player_name}: To the trip?
+
+Rei: Yes.
+
+Rei: I thought it would be nice to spend some time together outside of campus.
+
+{$player_name}: Well, I'm glad you came too. I've been wanting to hang out with more people and expand my social circle.
+
+Nar: His faint grin suddenly disappears, his gaze lingering on me for a moment. [i]Did... did I say something wrong?[/i]
+
+Nar: I glance toward the coffee table. The small container beside his glass catches my attention.
+
+{$player_name}: What's that?
+
+Nar: Rei follows my gaze.
+
+Rei: My medication.
+
+{$player_name}: Oh.
+
+Nar: I hesitate. It's melatonin. I look back at him.
+
+{$player_name}: Are you feeling okay?
+
+Rei: I'm fine.
+
+Nar: His answer comes a little too quickly.
+
+Rei: It's something I take occasionally. I've been having some trouble sleeping.
+
+{$player_name}: Is that why you're still awake?
+
+Rei: Partly.
+
+Nar: He gets up and picks up the container, slipping it into his pocket.
+
+Rei: Nothing you need to worry about.
+
+Nar: I'm not entirely sure what to say. He looks tired. More tired than I notice during the day.
+
+{$player_name}: You should get some rest.
+
+Rei: I will.
+
+Nar: He gives me a small, reassuring smile.
+
+Rei: You should, too. It's getting late.
+
+{$player_name}: Right. Goodnight, Rei.
+
+Rei: Goodnight, mon flocon.
+
+Nar: I start toward the stairs, but something makes me glance back.
+
+Nar: Rei is still downstairs, although I'm not entirely sure what he's doing now.
+
+Nar: Melatonin... Perhaps even overachievers like him occasionally need a little help getting some sleep. Still, I can't help wondering whether his sleepless nights have been going on for longer than he lets on.
+
+Nar: I can't help wondering how long he's been dealing with this.
+
+`<<endif>>`
+
+<<jump sleep1>>
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 8072,758
+__PrivCrochet_tags: 
+title: sleep1
+---
+<<jump reiDay1>>
+nar: Though I can't shake off the thoughts about Rei, exhaustion got the better of me. My eyelids turn inresistably heavy as I fall into sleep.
+nar: [camera shutter clicks] [i]]click--[/i], [i]]click--[/i], [i]]click--[/i]...??? Huh...?
+===
+__PrivCrochet_colorID: 0
+__PrivCrochet_position: 6473,585
+__PrivCrochet_tags: 
+title: cabinScene
+---
+<<jump cabinScene1>>
+Nar: By the time we're all settled in the cabin, the sky outside has already turned a deep shade of blue. The windows are fogged around the edges, and the fireplace gives the living room a comfortable warmth that makes it difficult to remember how cold it is outside.
+
+Nar: We proceed to take off our coats. Noel has somehow claimed the most comfortable spot on the couch, leaning back into it with a satisfied expression, while Estelle sits cross-legged on the rug, checking her phone. Rei, meanwhile, takes the armchair beside the fireplace, looking considerably more relaxed than he does earlier at the resort. And, of course, he takes off the reindeer headband.
+
+Noel: All right. Since we're apparently too tired to do anything productive, I propose a friendly game.
+
+{$player_name}: What kind of game do you have in mind?
+
+Noel: Poker. But with a little twist...
+
+Rei: That sounds suspiciously like something you're going to make up as you go.
+
+Noel: You say that like it's a bad thing. A little spontaneity never hurt anyone.
+
+Noel: Okay, the rule is simple. Whoever loses a round has to answer a question or complete a dare. The winner gets to decide.
+
+{$player_name}: And what happens if someone refuses?
+
+Noel: Then they owe everyone an embarrassing confession.
+
+Rei: That's awfully convenient. You've already prepared an excuse for when you lose.
+
+Noel: I'm touched that you think about me so much, Rei.
+
+Rei: It's difficult not to when you're announcing your intentions so loudly.
+
+Estelle: Can we actually start before this turns into a competition between the two of you?
+
+Nar: Estelle finishes shuffling and deals the cards. Noel immediately leans forward to inspect his deck, looking far too pleased with himself for someone who hasn't even played a round yet.
+
+Noel: Everyone ready?
+
+{$player_name}: I think so.
+
+Rei: Take your time. There's no need to rush.
+
+Noel: Listen to him. Already giving you advice.
+
+Rei: It's free. You should appreciate it.
+
+Noel: I'll consider it.
+
+Nar: The first few rounds are surprisingly competitive. Estelle plays cautiously, maintaining her usual composed expression. Noel keeps trying to read everyone's faces, while Rei seems almost unnervingly composed. I can't tell whether he's genuinely good at poker or simply very good at keeping a straight face.
+
+Nar: Unfortunately, I don't seem to have either advantage. My luck sucks.
+
+Noel: You're giving yourself away.
+
+{$player_name}: I'm literally just sitting here.
+
+Noel: Exactly. You're thinking too hard.
+
+Rei: He's right. You keep flicking your gaze between your cards and the table.
+
+{$player_name}: Both of you are watching me?!
+
+Noel: Don't worry. I'll be nice to you.
+
+Nar: Noel glances at me with a small, knowing smile before placing his cards down. I narrow my eyes at him, suspicious of whatever he's planning.
+
+Nar: Yeah... I'm doomed.
+
+Nar: Of course, I lose the first round. And naturally, Noel is more than happy to take advantage of the opportunity.
+
+Noel: Now, let's see... What should we have you do?
+
+Estelle: Don't make it too ridiculous.
+
+Nar: He taps his chin thoughtfully before suddenly snapping his fingers.
+
+Noel: I've got it! I dare you to impersonate Rei.
+
+{$player_name}: W-Wait, why him?!
+
+Noel: Because I think you've been paying a little too much attention to him. Surely you've picked up a thing or two?
+
+{$player_name}: Okay... here we go.
+
+Nar: I stand up to face everyone and begin acting out...
+
+<<choice("His strict, overachieving academic side.")>>
+    Nar: Rei is practically the definition of a perfectionist. He's meticulous about his work, incredibly disciplined, and always seems to have everything under control. Geez, I wish he could help me get an internship through his connections one day.
+
+    Nar: I straighten my posture and put on my best serious expression. I pretend to hold a pen and a research paper, occasionally nodding to myself and resting a hand against my chin.
+
+    {$player_name}: "Oh, this research paper is quite easy to decipher. My mentor certainly knows how to assign an interesting read. I'd say it's at least a ninety percent match with my expectations."
+
+    Rei: Ah...
+
+<<choice("His surprisingly skilled snowboarding side.")>>
+    Nar: Admittedly, Rei is rather impressive on the slopes. He makes snowboarding look almost effortless, as though he barely needs to think about what he's doing.
+
+    Nar: I imitate his snowboarding stance, shifting my weight from one side to the other. Of course, my posture is a little off, but I do my best to recreate his relaxed movements and composed expression.
+
+    {$player_name}: "I wasn't even trying when Noel was racing me."
+
+    Noel: HAHAHA! You're making him sound so arrogant!
+
+<<choice("His analytical and observant side.")>>
+    Nar: Rei has an uncanny habit of noticing the smallest details. Sometimes, I feel like he pays attention to things that the rest of us don't even think twice about.
+
+    Nar: I tilt my head slightly, staring straight at Rei as I attempt to recreate his thoughtful expression.
+
+    {$player_name}: "Interesting..."
+
+    Estelle: ...That's actually pretty convincing.
+
+    Noel: You're making him sound like he's interrogating us!
+===
+__PrivCrochet_colorID: 2
+__PrivCrochet_position: 7095,747
+__PrivCrochet_tags: 
+title: cabinScene1
+---
+<<if $snowboard_experience == "beginner">>`
+    <<jump secretRei>>
+<<else>>
+    <<jump sleep1>>
 ===

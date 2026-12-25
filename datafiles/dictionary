@@ -1,0 +1,39 @@
+cg => Draw or Draw GUI event
+cg_noel_estelle
+
+cg_rei
+
+cg_rei_doorway
+
+cg_rei_hallway
+
+
+bg_black
+=user prompt
+
+<<bg("bg_mountain_road")>>
+=the beginning when mc was walking to the resort
+
+<<bg("bg_resort")>>
+=resort view
+
+<<bg("bg_cabin")>>
+=mc enters the cabin and comments rei rich
+
+<<bg("bg_cabin_hallway")>>
+
+<<bg("bg_resort_slope")>>
+crowded slope where rei rented the stuff
+
+<<bg("bg_slope1")>>
+slope where mc falls
+
+<<bg("bg_slope2")>>
+slope where rei and noel raced
+
+<<bg("bg_slope3")>>
+slope where rei helps mc
+
+<<bg("bg_cabin_hallway_night")>>
+hallway night where mc sees rei
+
