@@ -12,12 +12,12 @@ title: Start
 <<bg("bg_black")>>
 <<get_player_input("player_name")>>
 Nar: What is your name?
-Narrator: Nice to meet you, {$player_name}!
+Nar: Nice to meet you, {$player_name}!
 Rei: "[i]{$player_name}.[/i] I'll call you that, then."
 <<jump pronouns>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 895,699
+__PrivCrochet_position: 895,694
 __PrivCrochet_tags: 
 title: pronouns
 ---
@@ -26,17 +26,17 @@ Nar: What are your pronouns?
     <<set $pronoun = "he">>
     <<set $pronoun_obj = "him">>
     <<set $pronoun_pos = "his">>
-    Rei: "[i]He.[/i] Noted. It suits you."
+    Rei: [i]He.[/i] Noted. It suits you.
 -> She
     <<set $pronoun = "she">>
     <<set $pronoun_obj = "her">>
     <<set $pronoun_pos = "her">>
-    Rei: "[i]She.[/i] Noted. It suits you."
+    Rei: [i]She.[/i] Noted. It suits you.
 -> They
     <<set $pronoun = "they">>
     <<set $pronoun_obj = "them">>
     <<set $pronoun_pos = "their">>
-    Rei: "[i]They.[/i] Noted. It suits you."
+    Rei: [i]They.[/i] Noted. It suits you.
 
 <<jump intro>>
 ===
@@ -55,7 +55,7 @@ __PrivCrochet_position: 1466,186
 __PrivCrochet_tags: 
 title: mcResponse
 ---
-{$player_name}: [i]"...What was that?"[/i]
+{$player_name}: [i]...What was that?[/i]
 <<jump mcIntro>>
 ===
 __PrivCrochet_colorID: 0
@@ -63,15 +63,15 @@ __PrivCrochet_position: 1791,740
 __PrivCrochet_tags: 
 title: mcIntro
 ---
-{$player_name}: "I go by the name {$player_name}. I was a pre-med upperclassman on the edge of drowning in deadlines, studying late, surrounded by drama, and barely hanging on."
-{$player_name}: "So when they offered a way out... even just for a few days in the mountains... I said yes."
-{$player_name}: "I thought it’d be a normal trip. Just snow, friends, and a break from everything else."
-{$player_name}: "But there’s something about the snow... it covers more than just the ground."
-{$player_name}: "And once you’re [wave]buried[/wave], it’s hard to remember which way was up."
+{$player_name}: I go by the name {$player_name}. I was a pre-med upperclassman on the edge of drowning in deadlines, studying late, surrounded by drama, and barely hanging on.
+{$player_name}: So when they offered a way out... even just for a few days in the mountains... I said yes.
+{$player_name}: I thought it’d be a normal trip. Just snow, friends, and a break from everything else.
+{$player_name}: But there’s something about the snow... it covers more than just the ground.
+{$player_name}: And once you’re [wave]buried[/wave], it’s hard to remember which way was up.
 <<jump day1>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 1284,640
+__PrivCrochet_position: 1284,638
 __PrivCrochet_tags: 
 title: introEllipsis
 ---
@@ -87,7 +87,7 @@ title: day1
 <<jump walkingScene>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 2410,230
+__PrivCrochet_position: 2410,229
 __PrivCrochet_tags: 
 title: walkingScene
 ---

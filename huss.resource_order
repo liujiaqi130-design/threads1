@@ -33,6 +33,7 @@
     {"name":"Sprites","order":5,"path":"folders/Sprites.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"fnt_vt323","order":1,"path":"fonts/fnt_vt323/fnt_vt323.yy",},
     {"name":"scribble_fallback_font","order":25,"path":"fonts/scribble_fallback_font/scribble_fallback_font.yy",},
     {"name":"obj_control","order":1,"path":"objects/obj_control/obj_control.yy",},
     {"name":"rm_thread","order":9,"path":"rooms/rm_thread/rm_thread.yy",},

@@ -57,7 +57,7 @@
   },
   "name":"huss",
   "resources":[
-    {"id":{"name":"fnt_bagel","path":"fonts/fnt_bagel/fnt_bagel.yy",},},
+    {"id":{"name":"fnt_vt323","path":"fonts/fnt_vt323/fnt_vt323.yy",},},
     {"id":{"name":"scribble_fallback_font","path":"fonts/scribble_fallback_font/scribble_fallback_font.yy",},},
     {"id":{"name":"obj_control","path":"objects/obj_control/obj_control.yy",},},
     {"id":{"name":"rm_thread","path":"rooms/rm_thread/rm_thread.yy",},},

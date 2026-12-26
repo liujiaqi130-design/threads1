@@ -16,7 +16,13 @@ if (IsChatterbox(chatterbox) && text != undefined)
         var _c = characters[$ _names[i]];
         if (_c.alpha > 0.01)
         {
-            var _is_char_speaking = (_speaker == _c.speaker_name || _speaker == "Nar");
+var _is_char_speaking = false;
+if (_speaker == _c.speaker_name) {
+    _is_char_speaking = true;
+} else if (_speaker == "Nar" || _speaker == "Narrator" || _speaker == "") {
+    _is_char_speaking = (string_pos(_c.speaker_name, text) > 0);
+}
+
             draw_sprite_ext(
                 _c.sprite,
                 _c.frame,
@@ -36,11 +42,19 @@ if (IsChatterbox(chatterbox) && text != undefined)
     draw_rectangle_center(room_width / 2, _yy, room_width, _margin_text, false, c_black, 0.5);
 
   // Dialogue text
+var _is_centered = (string_pos("[fa_center]", text) > 0);
+var _text_x = _is_centered ? (room_width / 2) : _margin_text;
+
+var _display_text = text;
+if (string_starts_with(_display_text, "Nar: ")) _display_text = string_delete(_display_text, 1, 5);
+else if (string_starts_with(_display_text, "Narrator: ")) _display_text = string_delete(_display_text, 1, 10);
+
 scribble(text)
     .starting_format("fnt_bagel", c_white)
-    .align(fa_left, fa_middle)
+    .align(_is_centered ? fa_center : fa_left, fa_middle)
     .wrap(room_width - (_margin_text * 2))
-    .draw(_margin_text, _yy);
+    .draw(_text_x, _yy);
+
 	
 if (input_active) {
     var _box_w = room_width * 0.6;

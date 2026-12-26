@@ -120,5 +120,5 @@ chatterbox_update();
 
 option_index = 0;
 
-size = [0.65, 0.70];
-color = [c_ltgray, c_white];
+size = [0.68, 0.70];
+color = [c_gray, c_white];
