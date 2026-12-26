@@ -49,39 +49,39 @@ characters = {
     }
 
 };
-
-ChatterboxAddFunction("char_show", function(_arr) {
-    var _c = characters[$ _arr[0]];
+///////////////////
+ChatterboxAddFunction("char_show", function(_name, _expr, _pos = undefined) {
+    var _c = characters[$ _name];
     if (is_undefined(_c)) return;
-    _c.frame = _c.exprs[$ _arr[1]] ?? 0;
-    if (array_length(_arr) >= 3) {
-        var _new_x = char_positions[$ _arr[2]] ?? _c.x;
+    _c.frame = _c.exprs[$ _expr] ?? 0;
+    if (!is_undefined(_pos)) {
+        var _new_x = char_positions[$ _pos] ?? _c.x;
         _c.x = _new_x;
         _c.target_x = _new_x;
     }
     _c.target_alpha = 1;
 });
 
-ChatterboxAddFunction("char_expr", function(_arr) {
-    var _c = characters[$ _arr[0]];
+ChatterboxAddFunction("char_expr", function(_name, _expr) {
+    var _c = characters[$ _name];
     if (is_undefined(_c)) return;
-    _c.frame = _c.exprs[$ _arr[1]] ?? _c.frame;
+    _c.frame = _c.exprs[$ _expr] ?? _c.frame;
 });
 
-ChatterboxAddFunction("char_move", function(_arr) {
-    var _c = characters[$ _arr[0]];
+ChatterboxAddFunction("char_move", function(_name, _pos) {
+    var _c = characters[$ _name];
     if (is_undefined(_c)) return;
-    _c.target_x = char_positions[$ _arr[1]] ?? _c.target_x;
+    _c.target_x = char_positions[$ _pos] ?? _c.target_x;
 });
 
-ChatterboxAddFunction("char_hide", function(_arr) {
-    if (_arr[0] == "all") {
+ChatterboxAddFunction("char_hide", function(_name) {
+    if (_name == "all") {
         var _names = struct_get_names(characters);
         for (var i = 0; i < array_length(_names); i++) {
             characters[$ _names[i]].target_alpha = 0;
         }
-    } else if (!is_undefined(characters[$ _arr[0]])) {
-        characters[$ _arr[0]].target_alpha = 0;
+    } else if (!is_undefined(characters[$ _name])) {
+        characters[$ _name].target_alpha = 0;
     }
 });
 
@@ -91,6 +91,28 @@ input_buffer = "";
 input_max_len = 20;
 
 ChatterboxAddFunction("get_player_input", action_get_player_input);
+typing_active = false;
+typing_var = "";
+typing_text = "";
+
+ChatterboxAddFunction("get_player_input", function(_arr) {
+    typing_active = true;
+    typing_var = is_array(_arr) ? _arr[0] : _arr;
+    typing_text = "";
+    keyboard_string = "";
+});
+ChatterboxAddFunction("sound", function(_arr) {
+    var _name = is_array(_arr) ? _arr[0] : _arr;
+    var _snd = asset_get_index(_name);
+    if (audio_exists(_snd)) audio_play_sound(_snd, 1, false);
+});
+
+ChatterboxAddFunction("cg", function(_arr) { 
+});
+
+ChatterboxAddFunction("title_card", function(_arr) {
+});
+
 
 chatterbox = ChatterboxCreate();
 ChatterboxJump(chatterbox, "Start");

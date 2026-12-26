@@ -59,6 +59,15 @@ if (input_active) {
         .draw(_box_x - (_box_w * 0.5) + 16, _box_y);
 }
 
+if (typing_active)
+{
+    draw_set_halign(fa_center);
+    draw_rectangle_center(room_width / 2, room_height / 2, 500, 110, false, c_black, 0.8);
+    draw_text(room_width / 2, room_height / 2 - 15, typing_text + "|");
+    draw_text(room_width / 2, room_height / 2 + 25, "(Press Enter)");
+}
+
+
     // Options
     if (ChatterboxGetOptionCount(chatterbox))
     {

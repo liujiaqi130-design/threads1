@@ -6,6 +6,20 @@ for (var i = 0; i < array_length(_names); i++) {
     _c.x = lerp(_c.x, _c.target_x, 0.12);
 }
 
+if (typing_active)
+{
+    typing_text = string_copy(keyboard_string, 1, 16); // max 16 characters
+    keyboard_string = typing_text;
+
+    if (keyboard_check_pressed(vk_enter) && string_length(string_trim(typing_text)) > 0)
+    {
+        ChatterboxVariableSet(typing_var, string_trim(typing_text));
+        typing_active = false;
+        chatterbox_update();
+    }
+    exit; // pauses Space/arrows while typing
+}
+
 var _count = ChatterboxGetOptionCount(chatterbox);
 
 if (input_active) {

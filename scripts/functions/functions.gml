@@ -26,7 +26,7 @@ function background_set_sprite(_arr) {
     var _back_id = layer_background_get_id(_lay_id);
     if (_back_id == -1) return;
 
-    var _bg_name = _arr[0];
+    var _bg_name = is_array(_arr) ? _arr[0] : _arr;
     var _spr = is_string(_bg_name) ? asset_get_index(_bg_name) : _bg_name;
 
     if (sprite_exists(_spr)) {

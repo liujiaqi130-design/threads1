@@ -1,6 +1,6 @@
 #__PrivCrochet_version:1
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: -10,313
+__PrivCrochet_position: -12,311
 __PrivCrochet_tags: 
 title: Start
 ---
@@ -10,8 +10,8 @@ title: Start
 <<declare $pronoun_pos = "">>
 
 <<bg("bg_black")>>
-Nar: What is your name?
 <<get_player_input("player_name")>>
+Nar: What is your name?
 Narrator: Nice to meet you, {$player_name}!
 Rei: "[i]{$player_name}.[/i] I'll call you that, then."
 <<jump pronouns>>
