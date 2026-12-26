@@ -17,6 +17,14 @@ function draw_rectangle_center(_x, _y, _width, _height, _outline, _color, _alpha
 	draw_set_alpha(_old_alpha);
 }
 
+function get_option_rect(_index) {
+    var _w = 400;
+    var _h = 64;
+    var _cx = room_width * 0.5;
+    var _cy = (room_height / 6) * (_index + 2);
+    return { x1: _cx - _w * 0.5, y1: _cy - _h * 0.5, x2: _cx + _w * 0.5, y2: _cy + _h * 0.5, cx: _cx, cy: _cy, w: _w, h: _h };
+}
+
 function background_set_sprite(_arr) {
     if (is_undefined(_arr)) return;
     if (!is_array(_arr)) _arr = [_arr];
@@ -50,5 +58,15 @@ function action_get_player_input(_arr) {
 function chatterbox_update(){
 	node = ChatterboxGetCurrent(chatterbox);
 	text = ChatterboxGetContent(chatterbox, 0);
+if (variable_instance_exists(id, "typist")) {
+    var _spk = ChatterboxGetContentSpeaker(chatterbox, 0);
+if (_spk == "Rei")          typist.sound([Sound_Rei_Noel], 100, 0.85, 0.90);
+else if (_spk == "Noel")    typist.sound([Sound_Rei_Noel], 100, 1.00, 1.08);
+else if (_spk == "Estelle") typist.sound([Sound_Estelle],  100, 0.98, 1.05);
+else                        typist.sound([Sound_voice],       100, 0.98, 1.04);
+
 }
+}
+
+
 

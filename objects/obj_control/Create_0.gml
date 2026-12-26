@@ -1,17 +1,49 @@
 /// @desc Initialize chatterbox and set variables
+window_set_cursor(cr_none);
+cursor_sprite = spr_idle;
 
 ChatterboxLoadFromFile("NewFile.yarn");
 ChatterboxAddFunction("bg", background_set_sprite);
+
+current_bgm = -1;
+
+
+ChatterboxAddFunction("bgm", function(_sound_name, _fade_ms = 1500) {
+    var _sound = asset_get_index(_sound_name);
+
+ 
+    if (audio_exists(current_bgm)) {
+        audio_sound_gain(current_bgm, 0, _fade_ms);
+    }
+
+    if (audio_exists(_sound)) {
+      
+        current_bgm = audio_play_sound(_sound, 10, true, 0);
+     
+        audio_sound_gain(current_bgm, 1, _fade_ms);
+    }
+});
+
+
+ChatterboxAddFunction("stop_bgm", function(_fade_ms = 1500) {
+    if (audio_exists(current_bgm)) {
+        audio_sound_gain(current_bgm, 0, _fade_ms);
+        current_bgm = -1;
+    }
+});
+
+
 
 char_positions = {
     left: room_width * 0.25,
     center: room_width * 0.5,
     right: room_width * 0.75
+	
 };
 
 characters = {
     estelle: {
-        sprite: spr_estelle, frame: 23, alpha: 0, target_alpha: 0,
+        sprite: spr_estelle, frame: 23, alpha: 0, target_alpha: 0, scale: 0.88, y_offset: -40,
         x: char_positions.left, target_x: char_positions.left,
         speaker_name: "Estelle",
         exprs: {
@@ -20,19 +52,18 @@ characters = {
             sur_talk: 16, sur: 17, emb_talk: 18, emb: 19, angry_talk: 20, angry: 21, neu_talk: 22, neu: 23
         }
     },
-       rei: {
-        sprite: spr_rei, frame: 23, alpha: 0, target_alpha: 0,
+    rei: {
+        sprite: spr_rei, frame: 23, alpha: 0, target_alpha: 0, scale: 1,  y_offset: 0,
         x: char_positions.center, target_x: char_positions.center,
         speaker_name: "Rei",
         exprs: {
-            sof_talk2: 0, sof_smile2: 1, nar_smile2: 2, nar_talk2: 3, nar_neu2: 4, neu_smile2: 5, talk2: 6, neu2: 7,
+            sof_talk2: 0, sof_smile2: 1, nar_smile2: 2, nar_talk2: 3, nar_neu2: 4, neu_smile2: 5, talk2: 6, neu2: 7, 
             sof_talk1: 8, sof_smile1: 9, nar_smile1: 10, nar_talk1: 11, nar_neu1: 12, neu_smile1: 13, talk1: 14, neu1: 15,
             sof_talk: 16, sof_smile: 17, nar_smile: 18, nar_talk: 19, nar_neu: 20, neu_smile: 21, talk: 22, neu: 23
         }
     },
-
     noel: {
-        sprite: spr_noel, frame: 8, alpha: 0, target_alpha: 0,
+        sprite: spr_noel, frame: 8, alpha: 0, target_alpha: 0, scale: 0.98, y_offset: 0,
         x: char_positions.right, target_x: char_positions.right,
         speaker_name: "Noel",
         exprs: {
@@ -47,7 +78,6 @@ characters = {
             neu: 8
         }
     }
-
 };
 ///////////////////
 ChatterboxAddFunction("char_show", function(_name, _expr, _pos = undefined) {
@@ -90,11 +120,9 @@ input_var_name = "player_name";
 input_buffer = "";
 input_max_len = 20;
 
-ChatterboxAddFunction("get_player_input", action_get_player_input);
 typing_active = false;
 typing_var = "";
 typing_text = "";
-
 ChatterboxAddFunction("get_player_input", function(_arr) {
     typing_active = true;
     typing_var = is_array(_arr) ? _arr[0] : _arr;
@@ -117,8 +145,11 @@ ChatterboxAddFunction("title_card", function(_arr) {
 chatterbox = ChatterboxCreate();
 ChatterboxJump(chatterbox, "Start");
 chatterbox_update();
+typist = scribble_typist();
+typist.in(0.7, 0);
+
 
 option_index = 0;
 
-size = [0.68, 0.70];
-color = [c_gray, c_white];
+size = [0.65, 0.66];
+color = [c_ltgray, c_white];

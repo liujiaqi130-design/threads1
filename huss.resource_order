@@ -30,6 +30,7 @@
     {"name":"Miscellaneous","order":8,"path":"folders/Scribble/Miscellaneous.yy",},
     {"name":"Quick Functions","order":9,"path":"folders/Scribble/Quick Functions.yy",},
     {"name":"Superfonts","order":10,"path":"folders/Scribble/Superfonts.yy",},
+    {"name":"SFX","order":11,"path":"folders/SFX.yy",},
     {"name":"Sprites","order":5,"path":"folders/Sprites.yy",},
   ],
   "ResourceOrderSettings":[
@@ -276,8 +277,14 @@
     {"name":"__shd_scribble_bake_outline_8dir_2px","order":2,"path":"shaders/__shd_scribble_bake_outline_8dir_2px/__shd_scribble_bake_outline_8dir_2px.yy",},
     {"name":"__shd_scribble_bake_outline_8dir","order":1,"path":"shaders/__shd_scribble_bake_outline_8dir/__shd_scribble_bake_outline_8dir.yy",},
     {"name":"__shd_scribble_bake_shadow","order":3,"path":"shaders/__shd_scribble_bake_shadow/__shd_scribble_bake_shadow.yy",},
+    {"name":"bgm_main","order":3,"path":"sounds/bgm_main/bgm_main.yy",},
+    {"name":"Sound_Estelle","order":2,"path":"sounds/Sound_Estelle/Sound_Estelle.yy",},
+    {"name":"Sound_voice","order":1,"path":"sounds/Sound_voice/Sound_voice.yy",},
     {"name":"scribble_fallback_bulletpoint","order":24,"path":"sprites/scribble_fallback_bulletpoint/scribble_fallback_bulletpoint.yy",},
     {"name":"spr_estelle","order":2,"path":"sprites/spr_estelle/spr_estelle.yy",},
+    {"name":"spr_idle","order":3,"path":"sprites/spr_idle/spr_idle.yy",},
+    {"name":"spr_link","order":4,"path":"sprites/spr_link/spr_link.yy",},
     {"name":"spr_rei","order":1,"path":"sprites/spr_rei/spr_rei.yy",},
+    {"name":"spr_type","order":5,"path":"sprites/spr_type/spr_type.yy",},
   ],
 }

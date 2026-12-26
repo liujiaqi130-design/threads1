@@ -10,10 +10,14 @@ title: Start
 <<declare $pronoun_pos = "">>
 
 <<bg("bg_black")>>
+Nar: Press space to jump to the next dialogue.
+Nar: White text is MC's thinking.
+Nar: Pink text is MC speaking.
+
 <<get_player_input("player_name")>>
 Nar: What is your name?
 Nar: Nice to meet you, {$player_name}!
-Rei: "[i]{$player_name}.[/i] I'll call you that, then."
+Rei: [i]{$player_name}.[/i] I'll call you that, then.
 <<jump pronouns>>
 ===
 __PrivCrochet_colorID: 0
@@ -41,7 +45,7 @@ Nar: What are your pronouns?
 <<jump intro>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 1078,217
+__PrivCrochet_position: 1077,217
 __PrivCrochet_tags: 
 title: intro
 ---
@@ -59,7 +63,7 @@ title: mcResponse
 <<jump mcIntro>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 1791,739
+__PrivCrochet_position: 1790,738
 __PrivCrochet_tags: 
 title: mcIntro
 ---
@@ -67,7 +71,7 @@ title: mcIntro
 {$player_name}: So when they offered a way out... even just for a few days in the mountains... I said yes.
 {$player_name}: I thought it’d be a normal trip. Just snow, friends, and a break from everything else.
 {$player_name}: But there’s something about the snow... it covers more than just the ground.
-{$player_name}: And once you’re [wave]buried[/wave], it’s hard to remember which way was up.
+{$player_name}: And once you’re [shake]buried[/shake], it’s hard to remember which way was up.
 <<jump day1>>
 ===
 __PrivCrochet_colorID: 0
@@ -87,11 +91,13 @@ title: day1
 <<jump walkingScene>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 2410,229
+__PrivCrochet_position: 2409,227
 __PrivCrochet_tags: 
 title: walkingScene
 ---
+<<bgm("bgm_main", 3000)>>
 <<bg("bg_mountain_road")>>
+
 Nar: It is a long walk down the winding road, and the cold bites through my snow jacket like tiny needles. My legs ache, and I still haven't shaken off the drowsiness from barely three hours of sleep.
 Nar: Towering Engelmann spruces line both sides of the road, their branches heavy with snow. It feels like we're trekking into some forgotten wilderness, sort of...
 
@@ -105,7 +111,7 @@ Nar: Towering Engelmann spruces line both sides of the road, their branches heav
 <<jump continueWalkingScene>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 2716,216
+__PrivCrochet_position: 2713,214
 __PrivCrochet_tags: 
 title: continueWalkingScene
 ---
@@ -124,31 +130,34 @@ Nar: He insists on carrying my bag, even when I tell him not to.
 Nar: He's the same guy who shows up during our trip planning session near the community park—barely part of the group, yet somehow manages to slip right into our little friend group.
 Nar: He offers us a ride and a cabin, saying it'll be "easier" that way.
 Nar: We have no real reason to say no. Still, I can't shake the thought—
-
-Nar: Why does he want to come?
 <<char_hide("all")>>
+Nar: Why does he want to come?
 <<jump resortShown>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 2994,189
+__PrivCrochet_position: 2989,184
 __PrivCrochet_tags: 
 title: resortShown
 ---
 <<bg("bg_resort")>>
 <<char_show("rei", "talk2", "center")>>
 Rei: We're here.
-<<char_expr("rei", "neu2")>>
+<<char_expr("rei", "neu_smile2")>>
+
 Nar: He says it while looking directly at me.
 Nar: I don't even realize I'm staring back until our eyes meet.
 Nar: I quickly avert my gaze, only to find myself taking in the scenery before us.
-
+<<char_hide("all")>>
+<<cg("cg_resort")>>
 Nar: The resort stretches out in front of us, almost like something out of a storybook. Wooden cottages stand nestled among the snow, their windows glowing with warm, inviting lights.
 Nar: Behind them looms a vast, snow-covered mountain range, its towering peaks seemingly swallowing the sky.
+<<char_show("rei", "nar_neu2", "center")>>
 <<char_move("rei", "right")>>
 
 <<char_show("noel", "neu_talk", "left")>>
+
 Noel: Told you, {$player_name}. A perfect place to spend your days off snowboarding with friends. Just look at how cozy this place is!
-<<char_expr("noel", "neu")>>
+<<char_expr("noel", "nar2")>>
 
 <<char_expr("rei", "nar_talk2")>>
 Rei: Fancy hearing that from you.
@@ -156,16 +165,16 @@ Rei: Fancy hearing that from you.
 
 <<char_expr("noel", "huh_frown")>>
 Noel: ...
-
 Nar: ...I don't like this.
 Nar: The atmosphere already feels strangely tense, even after the entire car ride.
 Nar: I suppose they don't get along very well...
-Nar: Actually, what am I saying? They definitely don't.
 <<char_hide("all")>>
+Nar: ...
+Nar: Actually, what am I saying? They definitely don't.
 <<jump toCabin>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 3213,70
+__PrivCrochet_position: 3212,70
 __PrivCrochet_tags: 
 title: toCabin
 ---
@@ -194,7 +203,6 @@ Noel: And I'll say it a fourth. This is once in a lifetime!
 <<char_expr("estelle", "angry_talk1")>>
 Estelle: It's snow, Noel. We've seen snow before.
 <<char_expr("estelle", "angry1")>>
-<<char_expr("noel", "neu_talk")>>
 
 <<char_expr("noel", "neu_talk")>>
 Noel: Not this much snow. It's like we're driving into a fantasy movie about Christmas.
@@ -210,17 +218,17 @@ Noel: Wait, so how big is this place?
 <<char_expr("noel", "huh")>>
 <<char_expr("rei", "talk2")>>
 Rei: Pretty large. There are several slopes, depending on your experience level. Some are fairly gentle, while others are more challenging.
-<<char_expr("rei", "neu_neu2")>>
+<<char_expr("rei", "neu2")>>
 
-<<char_expr("estelle", "neu_talk1")>>
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: Noel, don't get any ideas.
-<<char_expr("estelle", "neu1")>>
+<<char_expr("estelle", "angry1")>>
 
 <<char_expr("noel", "huh_talk")>>
 Noel: Why does everyone assume I'm going to do something [i]stupid[/i]?
 <<char_expr("noel", "huh")>>
 
-<<char_expr("estelle", "neu_talk1")>>
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: ...I guess common sense isn't very common.
 <<char_expr("estelle", "neu1")>>
 
@@ -230,8 +238,9 @@ Noel: That's hurtful.
 
 <<char_expr("rei", "talk2")>>
 Rei: There are also a few beginner-friendly routes. We can take those first if anyone wants to get comfortable.
-<<char_expr("rei", "neu_smile2")>>
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("rei", "neu_smile2")>>
 {$player_name}: That sounds good. I haven't snowboarded in a while.
 
 <<char_expr("noel", "neu_talk")>>
@@ -247,21 +256,20 @@ Noel: You worry too much.
 <<char_expr("noel", "neu_frown")>>
 
 <<char_expr("estelle", "neu_talk1")>>
-Estelle: And you worry too little. We are like yin and yang, but I suppose that balances things out.
+Estelle: And you worry too little.
 <<char_expr("estelle", "neu1")>>
-
+Nar: Estelle and Noel are like yin and yang, but I suppose that balances things out.
 <<char_expr("rei", "sof_talk2")>>
 Rei: It's better to be careful. There's no need to rush.
 <<char_expr("rei", "sof_smile2")>>
 <<cg("cg_rei_glance")>>
 Rei: We'll have plenty of time.
-
+<<cg("none")>>
 {$player_name}: Y-yeah...
 
 Nar: I can still hear Noel's endless commentary and Estelle's equally endless attempts to silence him despite the gusty flurries.
 Nar: Despite the cold, I can't help but feel a little warmer. Perhaps by them.
 
-<<cg("none")>>
 Nar: We continue advancing on the pavement. Soon, a small cluster of cabins comes into view between the trees.
 
 <<char_expr("noel", "huh_talk")>>
@@ -270,7 +278,7 @@ Noel: Oh! Is that it?
 
 <<char_expr("rei", "talk2")>>
 Rei: Yes. We're almost there.
-<<char_expr("rei", "neu_smile2")>>
+<<char_expr("rei", "neu")>>
 
 <<char_hide("noel")>>
 <<char_hide("rei")>>
@@ -298,7 +306,7 @@ title: reiScene1
 Empty Text
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 3429,-52
+__PrivCrochet_position: 3428,-52
 __PrivCrochet_tags: 
 title: insideCabin
 ---
@@ -392,7 +400,7 @@ title: reiDay1
 [fa_center][#B02D2A]You always do.
 ===
 __PrivCrochet_colorID: 2
-__PrivCrochet_position: 3718,260
+__PrivCrochet_position: 3717,260
 __PrivCrochet_tags: 
 title: settlingIn
 ---
@@ -402,18 +410,18 @@ title: settlingIn
 Nar: The cabin is quieter now that everyone has finished bringing their luggage inside.
 Nar: The faint sound of conversation drifts from downstairs. Noel seems to have already made himself comfortable, while Estelle is occupied with her own belongings.
 Nar: I decide to take a moment to look around.
-{$player_name}: "This place is bigger than I expected."
+{$player_name}: This place is bigger than I expected.
 Nar: I walk through the second floor, passing a few doors before reaching the shared bedroom. Two bunk beds sit against opposite walls, with enough room between them to accommodate everyone's luggage.
-{$player_name}: "So this is where we're staying..."
+{$player_name}: So this is where we're staying...
 Nar: I set my bag beside the lower bunk and glance around the room.
 Nar: Before I can explore any further, Noel's voice echoes from downstairs.
-Noel: "{$player_name}!"
-{$player_name}: "Huh?"
-Noel: "Are you done unpacking yet?!"
-{$player_name}: "Almost!"
-Noel: "Then hurry up! We didn't come all this way just to sit inside!"
-Estelle: "Noel, we've barely arrived."
-Noel: "Exactly! And I'm already wasting precious snowboarding time!"
+Noel: {$player_name}
+{$player_name}: Huh?
+Noel: Are you done unpacking yet?!
+{$player_name}: Almost!
+Noel: Then hurry up! We didn't come all this way just to sit inside!
+Estelle: Noel, we've barely arrived.
+Noel: Exactly! And I'm already wasting precious snowboarding time!
 Nar: I hear him moving around downstairs, followed by the unmistakable sound of him rummaging through his things.
 {$player_name}: [i](He's really excited, isn't he?)[/i]
 Nar: I look back at my luggage. I should probably get everything ready before we head out.
@@ -481,7 +489,7 @@ Nar: I shake the thought away and head downstairs.
 <<jump snowboardScene1>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 3992,506
+__PrivCrochet_position: 3990,504
 __PrivCrochet_tags: 
 title: cabin_branchB
 ---
@@ -824,7 +832,7 @@ Nar: Although, I haven't really mentioned how much experience I have with snowbo
     <<jump snowboardingScene3(2)>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 5027,-103
+__PrivCrochet_position: 5027,-104
 __PrivCrochet_tags: 
 title: snowboardingScene3(1)
 ---
@@ -1055,7 +1063,7 @@ Nar: I can't quite explain why my face feels warmer than it should.
 <<jump snowboardingScene3(3)>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 4830,510
+__PrivCrochet_position: 4829,509
 __PrivCrochet_tags: 
 title: snowboardingScene3(2)
 ---
@@ -1204,7 +1212,7 @@ Estelle: Come on. Let's sit down to watch him embarrass himself.
 <<jump snowboardingScene3(4)>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 5777,529
+__PrivCrochet_position: 5777,528
 __PrivCrochet_tags: 
 title: snowboardingScene4
 ---
@@ -1450,7 +1458,7 @@ Noel: That's not an answer!
 <<jump recap>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 5410,-126
+__PrivCrochet_position: 5409,-127
 __PrivCrochet_tags: 
 title: snowboardingScene3(3)
 ---
