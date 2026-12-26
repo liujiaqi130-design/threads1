@@ -1,6 +1,6 @@
 #__PrivCrochet_version:1
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: -12,311
+__PrivCrochet_position: -12,310
 __PrivCrochet_tags: 
 title: Start
 ---
@@ -41,7 +41,7 @@ Nar: What are your pronouns?
 <<jump intro>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 1079,217
+__PrivCrochet_position: 1078,217
 __PrivCrochet_tags: 
 title: intro
 ---
@@ -51,7 +51,7 @@ title: intro
 <<jump introEllipsis>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 1466,186
+__PrivCrochet_position: 1465,186
 __PrivCrochet_tags: 
 title: mcResponse
 ---
@@ -59,7 +59,7 @@ title: mcResponse
 <<jump mcIntro>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 1791,740
+__PrivCrochet_position: 1791,739
 __PrivCrochet_tags: 
 title: mcIntro
 ---
@@ -114,7 +114,7 @@ title: continueWalkingScene
 Nar: I glance around at my friends. Noel and Estelle are busy debating life smarts, while I'm stuck suffering through sleep deprivation. All I can hear are our boots crunching against the snow as we walk along the side of the road.
 <<char_hide("all")>>
 
-<<char_show("rei", "neu", "center")>>
+<<char_show("rei", "neu2", "center")>>
 
 Nar: I avert my gaze—and there he is. The quiet guy who's tagged along.
 
@@ -130,7 +130,7 @@ Nar: Why does he want to come?
 <<jump resortShown>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 2995,190
+__PrivCrochet_position: 2994,189
 __PrivCrochet_tags: 
 title: resortShown
 ---
@@ -210,7 +210,7 @@ Noel: Wait, so how big is this place?
 <<char_expr("noel", "huh")>>
 <<char_expr("rei", "talk2")>>
 Rei: Pretty large. There are several slopes, depending on your experience level. Some are fairly gentle, while others are more challenging.
-<<char_expr("rei", "neu_smile2")>>
+<<char_expr("rei", "neu_neu2")>>
 
 <<char_expr("estelle", "neu_talk1")>>
 Estelle: Noel, don't get any ideas.
@@ -329,7 +329,7 @@ Rei: I suppose I've grown fond of the place.
 <<char_expr("rei", "sof_smile")>>
 
 <<char_move("rei", "right")>>
-<<char_show("noel", "confi", "center")>>
+<<char_show("noel", "huh", "center")>>
 <<char_expr("noel", "neu_talk")>>
 Noel: Well, you certainly know how to pick a vacation spot.
 <<char_expr("noel", "confi")>>
