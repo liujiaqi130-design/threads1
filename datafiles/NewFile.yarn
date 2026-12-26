@@ -1,6 +1,6 @@
 #__PrivCrochet_version:1
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: -11,312
+__PrivCrochet_position: -10,313
 __PrivCrochet_tags: 
 title: Start
 ---
@@ -71,7 +71,7 @@ title: mcIntro
 <<jump day1>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 1285,641
+__PrivCrochet_position: 1284,640
 __PrivCrochet_tags: 
 title: introEllipsis
 ---
@@ -87,7 +87,7 @@ title: day1
 <<jump walkingScene>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 2411,231
+__PrivCrochet_position: 2410,230
 __PrivCrochet_tags: 
 title: walkingScene
 ---
@@ -105,25 +105,28 @@ Nar: Towering Engelmann spruces line both sides of the road, their branches heav
 <<jump continueWalkingScene>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 2718,217
+__PrivCrochet_position: 2716,216
 __PrivCrochet_tags: 
 title: continueWalkingScene
 ---
-<<cg("cg_noel_estelle")>>
+<<char_show("noel", "confi", "left")>>
+<<char_show("estelle", "angry_talk1", "right")>>
 Nar: I glance around at my friends. Noel and Estelle are busy debating life smarts, while I'm stuck suffering through sleep deprivation. All I can hear are our boots crunching against the snow as we walk along the side of the road.
-<<cg("none")>>
+<<char_hide("all")>>
+
+<<char_show("rei", "neu", "center")>>
 
 Nar: I avert my gaze—and there he is. The quiet guy who's tagged along.
-<<cg("cg_rei")>>
+
 Nar: He insists on carrying my bag, even when I tell him not to.
-<<cg("none")>>
+
 
 Nar: He's the same guy who shows up during our trip planning session near the community park—barely part of the group, yet somehow manages to slip right into our little friend group.
 Nar: He offers us a ride and a cabin, saying it'll be "easier" that way.
 Nar: We have no real reason to say no. Still, I can't shake the thought—
 
 Nar: Why does he want to come?
-
+<<char_hide("all")>>
 <<jump resortShown>>
 ===
 __PrivCrochet_colorID: 0
@@ -132,27 +135,33 @@ __PrivCrochet_tags:
 title: resortShown
 ---
 <<bg("bg_resort")>>
-
-Rei: "We're here."
-
+<<char_show("rei", "talk2", "center")>>
+Rei: We're here.
+<<char_expr("rei", "neu2")>>
 Nar: He says it while looking directly at me.
 Nar: I don't even realize I'm staring back until our eyes meet.
 Nar: I quickly avert my gaze, only to find myself taking in the scenery before us.
 
 Nar: The resort stretches out in front of us, almost like something out of a storybook. Wooden cottages stand nestled among the snow, their windows glowing with warm, inviting lights.
 Nar: Behind them looms a vast, snow-covered mountain range, its towering peaks seemingly swallowing the sky.
+<<char_move("rei", "right")>>
 
-Noel: "Told you, {$player_name}. A perfect place to spend your days off snowboarding with friends. Just look at how cozy this place is!"
+<<char_show("noel", "neu_talk", "left")>>
+Noel: Told you, {$player_name}. A perfect place to spend your days off snowboarding with friends. Just look at how cozy this place is!
+<<char_expr("noel", "neu")>>
 
-Rei: "Fancy hearing that from you."
+<<char_expr("rei", "nar_talk2")>>
+Rei: Fancy hearing that from you.
+<<char_expr("rei", "nar_smile2")>>
 
-Noel: "..."
+<<char_expr("noel", "huh_frown")>>
+Noel: ...
 
 Nar: ...I don't like this.
 Nar: The atmosphere already feels strangely tense, even after the entire car ride.
 Nar: I suppose they don't get along very well...
 Nar: Actually, what am I saying? They definitely don't.
-
+<<char_hide("all")>>
 <<jump toCabin>>
 ===
 __PrivCrochet_colorID: 0
@@ -165,28 +174,85 @@ title: toCabin
 Nar: We check in with the front and started heading toward the cabin rented by Rei. Oddly generous of him.
 Nar: The scenery during our walk provides a sense of calm—tall trees, thick snow, and distant peaks—all I ever wanted ever since semester one started.
 
+<<char_show("estelle", "neu1", "left")>>
+<<char_show("rei", "neu2", "right")>>
+<<char_show("noel", "neu", "center")>>
+
+<<char_expr("noel", "neu_talk")>>
 Noel: Okay, this is wild.
+<<char_expr("noel", "neu")>>
+
+<<char_expr("estelle", "angry_talk1")>>
+<<char_expr("noel", "neu_frown")>>
 Estelle: Ughhh Noel, for the third time you've said it.
+<<char_expr("estelle", "angry1")>>
+
+<<char_expr("noel", "neu_talk")>>
 Noel: And I'll say it a fourth. This is once in a lifetime!
+<<char_expr("noel", "confi")>>
+
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: It's snow, Noel. We've seen snow before.
+<<char_expr("estelle", "angry1")>>
+<<char_expr("noel", "neu_talk")>>
+
+<<char_expr("noel", "neu_talk")>>
 Noel: Not this much snow. It's like we're driving into a fantasy movie about Christmas.
+<<char_expr("noel", "neu")>>
 {$player_name}: It really is beautiful...
 Nar: I look up, watching the distant mountain peaks disappear behind a thin layer of mist.
 {$player_name}: I didn't realize the resort was built on such a perfect landmark.
+<<char_expr("rei", "sof_talk2")>>
 Rei: The cabin is a little farther ahead. The resort itself is spread across the other side of the mountain.
+<<char_expr("rei", "sof_smile2")>>
+<<char_expr("noel", "huh_talk")>>
 Noel: Wait, so how big is this place?
+<<char_expr("noel", "huh")>>
+<<char_expr("rei", "talk2")>>
 Rei: Pretty large. There are several slopes, depending on your experience level. Some are fairly gentle, while others are more challenging.
+<<char_expr("rei", "neu_smile2")>>
+
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: Noel, don't get any ideas.
+<<char_expr("estelle", "neu1")>>
+
+<<char_expr("noel", "huh_talk")>>
 Noel: Why does everyone assume I'm going to do something [i]stupid[/i]?
+<<char_expr("noel", "huh")>>
+
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: ...I guess common sense isn't very common.
+<<char_expr("estelle", "neu1")>>
+
+<<char_expr("noel", "huh_talk")>>
 Noel: That's hurtful.
+<<char_expr("noel", "huh_frown")>>
+
+<<char_expr("rei", "talk2")>>
 Rei: There are also a few beginner-friendly routes. We can take those first if anyone wants to get comfortable.
+<<char_expr("rei", "neu_smile2")>>
+
 {$player_name}: That sounds good. I haven't snowboarded in a while.
+
+<<char_expr("noel", "neu_talk")>>
 Noel: Come on, it'll come back to you! Besides, we're here to have fun.
+<<char_expr("noel", "confi")>>
+
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: Some of us would also like to return home in one piece.
+<<char_expr("estelle", "angry1")>>
+
+<<char_expr("noel", "neu_talk")>>
 Noel: You worry too much.
+<<char_expr("noel", "neu_frown")>>
+
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: And you worry too little. We are like yin and yang, but I suppose that balances things out.
+<<char_expr("estelle", "neu1")>>
+
+<<char_expr("rei", "sof_talk2")>>
 Rei: It's better to be careful. There's no need to rush.
+<<char_expr("rei", "sof_smile2")>>
 <<cg("cg_rei_glance")>>
 Rei: We'll have plenty of time.
 
@@ -196,17 +262,32 @@ Nar: I can still hear Noel's endless commentary and Estelle's equally endless at
 Nar: Despite the cold, I can't help but feel a little warmer. Perhaps by them.
 
 <<cg("none")>>
-
 Nar: We continue advancing on the pavement. Soon, a small cluster of cabins comes into view between the trees.
-Noel: Oh! Is that it?
-Rei: Yes. We're almost there.
 
+<<char_expr("noel", "huh_talk")>>
+Noel: Oh! Is that it?
+<<char_expr("noel", "huh")>>
+
+<<char_expr("rei", "talk2")>>
+Rei: Yes. We're almost there.
+<<char_expr("rei", "neu_smile2")>>
+
+<<char_hide("noel")>>
+<<char_hide("rei")>>
+<<char_move("estelle", "center")>>
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: So, what do you think, {$player_name}? Think it would be a great place to take a break from everything?
+<<char_expr("estelle", "neu1")>>
+
 {$player_name}: Wha—? Oh yeah! Of course! Thanks for reaching out.
 Nar: Estelle approaches silently and walked beside me, just as she always does. Well, she's been a part of my life since we were kids.
 Nar: Estelle... Some might say she is a bit unusual, perhaps too stubborn at times, but she is a loyal friend to me in ways that most people aren’t.
 
+<<char_hide("estelle")>>
+<<char_show("rei", "neu2", "center")>>
 Nar: Rei stopped by a cabin and unlocked the door with his keys.
+<<char_hide("all")>>
+
 <<jump insideCabin>>
 ===
 __PrivCrochet_colorID: 0
@@ -217,7 +298,7 @@ title: reiScene1
 Empty Text
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 3430,-51
+__PrivCrochet_position: 3429,-52
 __PrivCrochet_tags: 
 title: insideCabin
 ---
@@ -227,32 +308,56 @@ Nar: I can't help but wonder how much a place like this costs. Rei must be prett
 
 {$player_name}: Rei, you have this cabin all to yourself?
 
+<<char_show("rei", "neu", "center")>>
 Nar: Rei pauses for a moment, his gaze drifting toward the windows.
 
+<<char_expr("rei", "talk")>>
 Rei: More or less. I come here occasionally when I need some time away.
+<<char_expr("rei", "neu")>>
 
 {$player_name}: By yourself???
 
+<<char_expr("rei", "talk")>>
 Rei: Usually. It's rather quiet around here, especially outside the holiday season.
+<<char_expr("rei", "neu")>>
 
+<<char_expr("rei", "sof_smile")>>
 Nar: His expression softens slightly as he looks around the room.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: I suppose I've grown fond of the place.
+<<char_expr("rei", "sof_smile")>>
 
+<<char_move("rei", "right")>>
+<<char_show("noel", "confi", "center")>>
+<<char_expr("noel", "neu_talk")>>
 Noel: Well, you certainly know how to pick a vacation spot.
+<<char_expr("noel", "confi")>>
 
+<<char_show("estelle", "sur", "left")>>
+<<char_expr("estelle", "sur_talk")>>
 Estelle: That's one way to put it. Most of us would be lucky to afford a weekend here.
+<<char_expr("estelle", "neu")>>
 
+<<char_expr("rei", "talk")>>
 Rei: It's not as expensive as it looks.
+<<char_expr("rei", "neu")>>
 
+<<char_expr("estelle", "neu_talk")>>
 Estelle: Somehow, I doubt that.
+<<char_expr("estelle", "neu")>>
 
+<<char_expr("rei", "sof_talk")>>
 Rei: You'd be surprised.
+<<char_expr("rei", "sof_smile")>>
 
 Nar: He says it with a faint smile, making no attempt to elaborate.
 
+<<char_expr("rei", "talk")>>
 Rei: Anyway, make yourselves comfortable. There's plenty of room.
+<<char_expr("rei", "neu_smile")>>
 
+<<char_hide("all")>>
 <<jump settlingIn>>
 ===
 __PrivCrochet_colorID: 3
@@ -287,7 +392,7 @@ title: reiDay1
 [fa_center][#B02D2A]You always do.
 ===
 __PrivCrochet_colorID: 2
-__PrivCrochet_position: 3718,262
+__PrivCrochet_position: 3718,260
 __PrivCrochet_tags: 
 title: settlingIn
 ---
@@ -328,83 +433,108 @@ title: cabin_branchA
 Nar: I crouch beside my bag and unzip the front compartment.
 Nar: At first glance, everything seems normal.
 Nar: But something catches my attention.
-{$player_name}: "...Huh?"
+{$player_name}: ...Huh?
 Nar: I pull out a shirt.
 Nar: I could've sworn I folded it differently.
 Nar: The sleeves are tucked in more neatly than I remember, almost as if someone had taken the time to refold it.
 Nar: I look through the rest of my belongings.
-{$player_name}: "Where's my hair tie...?"
+{$player_name}: Where's my hair tie...?
 Nar: I check the smaller compartment again.
 Nar: Nothing.
 Nar: Then I notice my lip balm sitting near the edge of the bag, even though I'm fairly certain I left it tucked away.
-{$player_name}: "That's weird..."
+{$player_name}: That's weird...
 Nar: Maybe I misplaced everything while unpacking.
 Nar: I hesitate before putting the shirt back.
 Nar: Footsteps approach from the hallway.
 <<cg("cg_rei_doorway")>>
-Rei: "Looking for something?"
+Rei: Looking for something?
 Nar: I turn around.
 Nar: Rei is standing near the doorway, already dressed for the cold.
-{$player_name}: "Oh, Rei. I was just checking my bag."
-Rei: "I see."
+{$player_name}: Oh, Rei. I was just checking my bag.
+Rei: I see.
 Nar: He glances briefly at the open luggage.
-{$player_name}: "I think some of my things got mixed up."
-Rei: "Did they?"
-{$player_name}: "Yeah. I can't seem to find my hair tie."
-Nar: Rei pauses for a moment.[delay,500]
-Rei: "You were digging through it earlier, weren't you?"
-{$player_name}: "...What?"
-Rei: "Your bag. You were looking through it earlier."
-{$player_name}: "Oh. Yeah, I guess I was."
-Rei: "Then maybe you misplaced it."
+{$player_name}: I think some of my things got mixed up.
+Rei: Did they?
+{$player_name}: Yeah. I can't seem to find my hair tie.
+Nar: Rei pauses for a moment.
+Rei: You were digging through it earlier, weren't you?
+{$player_name}: ...What?
+Rei: Your bag. You were looking through it earlier.
+{$player_name}: Oh. Yeah, I guess I was.
+Rei: Then maybe you misplaced it.
 Nar: He gives a small, reassuring smile.
-Rei: "It happens. Don't worry too much about it."
+Rei: It happens. Don't worry too much about it.
 Nar: I look back down at my belongings.
-{$player_name}: "Right... Maybe."
-Rei: "Anyway, Noel's been asking about you."
+{$player_name}: Right... Maybe.
+Rei: Anyway, Noel's been asking about you.
 Nar: He steps aside, allowing me to pass.
-Rei: "Wouldn't want to keep him waiting."
+Rei: Wouldn't want to keep him waiting.
 Nar: I zip my bag shut and stand up.
-{$player_name}: "Yeah. I'll be down in a minute."
-Rei: "Take your time."
+{$player_name}: Yeah. I'll be down in a minute.
+Rei: Take your time.
 <<cg("none")>>
 Nar: He walks away, his footsteps gradually fading down the hallway.
 Nar: I glance at my bag one last time.
 {$player_name}: [i](Did I really just forget where I put everything?)[/i]
 Nar: Something about the conversation feels strangely familiar, though I can't quite put my finger on it.
-Nar: I shake the thought away and head downstairs.
+Nar: I shake the thought away and head downstairs. 
 <<jump snowboardScene1>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 3992,507
+__PrivCrochet_position: 3992,506
 __PrivCrochet_tags: 
 title: cabin_branchB
 ---
 Nar: I decide to leave my luggage alone for now.
 Nar: There's no point keeping everyone waiting.
 Nar: I grab my jacket, gloves, and goggles before checking that my phone is safely tucked away.
-{$player_name}: "Let's see... Jacket, gloves, goggles..."
+{$player_name}: Let's see... Jacket, gloves, goggles...
 Nar: I check my things one last time.
-{$player_name}: "Okay, I think that's everything."
+{$player_name}: Okay, I think that's everything.
 Nar: As I leave the room, I nearly bump into Rei, who's carrying his own snowboarding equipment.
+<<char_hide("all")>>
 <<cg("cg_rei_hallway")>>
-Rei: "Heading out?"
-{$player_name}: "Yeah. Noel's getting impatient."
-Rei: "That sounds like him."
+Rei: Heading out?
+{$player_name}: Yeah. Noel's getting impatient.
+Rei: That sounds like him.
 Nar: He gives a faint smile.
-Rei: "You should probably hurry. He's been talking about the slopes since we arrived."
-{$player_name}: "I noticed."
+Rei: You should probably hurry. He's been talking about the slopes since we arrived.
+{$player_name}: I noticed.
 <<cg("none")>>
 Nar: We make our way downstairs together.
 <<bg("bg_cabin_downstairs")>>
-Noel: "FINALLY!"
-Estelle: "You say that as if you've been waiting for hours."
-Noel: "I have!"
-Estelle: "It's been ten minutes."
-Noel: "Same thing."
-Nar: I laugh as Noel grabs his equipment.
-Noel: "Come on! Let's go!"
+
+<<char_show("noel", "neu", "right")>>
+<<char_show("estelle", "neu1", "left")>>
+
+<<char_expr("noel", "neu_talk")>>
+Noel: FINALLY!
+<<char_expr("noel", "neu")>>
+
+<<char_expr("estelle", "angry_talk1")>>
+Estelle: You say that as if you've been waiting for hours.
+<<char_expr("estelle", "angry1")>>
+
+<<char_expr("noel", "huh_talk")>>
+Noel: I have!
+<<char_expr("noel", "ang_frown")>>
+
+<<char_expr("estelle", "neu_talk1")>>
+Estelle: It's been ten minutes.
+<<char_expr("estelle", "neu1")>>
+
+<<char_expr("noel", "neu_talk")>>
+Noel: Same thing.
+<<char_expr("noel", "confi")>>
+
+Nar: I laugh as Noel winks ever so animatedly.
+
+<<char_expr("noel", "neu_talk")>>
+Noel: Come on! Let's go!
+<<char_expr("noel", "confi")>>
+
 Nar: For now, everything feels just as it should.
+<<char_hide("all")>>
 <<jump snowboardScene1>>
 ===
 __PrivCrochet_colorID: 0
@@ -418,124 +548,215 @@ Nar: The resort is considerably livelier than I expect.
 Nar: Families shuffle through the entrance, groups of friends gather around the equipment rentals, and the occasional burst of laughter carries across the snowy grounds.
 Nar: The whole place feels surprisingly welcoming, almost enough to make me forget how little sleep I got last night.
 
+<<char_show("noel", "neu", "right")>>
+<<char_show("estelle", "neu1", "left")>>
+
+<<char_expr("noel", "neu_talk")>>
 Noel: ALRIGHT! Who's ready?
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: Could you lower your volume by approximately seventy-five percent?
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Absolutely not..!
+<<char_expr("noel", "huh")>>
 
 Nar: Noel flashes a sly grin, seemingly immune to Estelle's complaints. He then nudges Estelle toward the downward slope, causing her to stumble slightly before catching her balance.
 
-Nar: I can't help but laugh. It's difficult to tell whether he's genuinely this excited or simply incapable of being quiet.
+Nar: I snicker. It's difficult to tell whether he's genuinely this excited or simply incapable of being quiet.
 
 {$player_name}: I guess someone's been looking forward to this.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You have no idea. I've been WAITING for this moment.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: Since yesterday?
+<<char_expr("estelle", "sur1")>>
 
 Nar: Estelle catches her shock and rests her hands on her hips.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Since birth.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: My condolences to your parents.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "ang_frown")>>
 Nar: Noel places a hand over his heart, looking thoroughly offended.
 
+<<char_show("rei", "neu2", "center")>>
+<<char_expr("rei", "talk2")>>
 Rei: Have you all rented your equipment yet?
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Not yet. I was actually waiting for someone to take charge.
+<<char_expr("noel", "huh")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: That's a concerning way to phrase it...
+<<char_expr("estelle", "neu1")>>
 
 {$player_name}: You...forgot your snowboard, the purpose of the whole entire trip?
 
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: That's a waste of all of this swag you've got.
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: Then I'll help you sort it out.
+<<char_expr("rei", "neu2")>>
 
 Nar: Rei says this rather casually, already making his way toward the rental counter.
 Nar: He's surprisingly familiar with the place, navigating the area without much hesitation.
 
 {$player_name}: Have you been here before?
 
+<<char_expr("rei", "talk2")>>
 Rei: A couple of times.
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: A COUPLE? You say that like you've been here your entire life.
+<<char_expr("noel", "huh")>>
 
+<<char_expr("rei", "sof_talk2")>>
 Rei: Hm, something like that.
+<<char_expr("rei", "sof_smile2")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: That's an awfully vague answer.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: Is it?
+<<char_expr("rei", "sof_smile2")>>
 
 Nar: He gives her a faint smile, seemingly unbothered by the remark.
 
+<<char_expr("rei", "talk2")>>
 Rei: Come on. We should get our equipment before the lines get any longer.
+<<char_expr("rei", "neu2")>>
 
+<<char_hide("all")>>
 
 <<bg("slope1")>>
 
 Nar: After getting fitted with our equipment, we finally make our way toward the slopes through the ski-lift
 Nar: The snow stretches out beneath the bright winter sky, glistening whenever the sunlight catches its surface.
 
+<<char_show("estelle", "neu2", "left")>>
+<<char_show("noel", "confi", "center")>>
+<<char_show("rei", "neu1", "right")>>
+
+<<char_expr("noel", "neu_talk")>>
 Noel: Okay. New rule.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk2")>>
 Estelle: I already don't like where this is going.
+<<char_expr("estelle", "angry2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Nobody gets to leave until someone has beaten me.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: What if I have a legitimate complaint?
+<<char_expr("estelle", "neu2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Especially then.
+<<char_expr("noel", "confi")>>
 
 {$player_name}: Noel! That doesn't sound very fair.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Democracy has failed us.
+<<char_expr("noel", "neu_frown")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: I think we can make an exception for legitimate complaints.
+<<char_expr("rei", "neu_smile1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: You're supposed to be on my side!
+<<char_expr("noel", "ang")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: I wasn't aware there were sides.
+<<char_expr("rei", "neu1")>>
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: There aren't. Noel just enjoys losing arguments.
+<<char_expr("estelle", "neu2")>>
 
 Nar: I let out a small laugh.
 Nar: Somehow, the four of us manage to turn even the simplest things into an argument.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Have you snowboarded recently, {$player_name}?
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: Not really. It's been a while.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: That's alright. You don't have to keep up with anyone.
+<<char_expr("rei", "sof_smile1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Hey! I wasn't planning on leaving anyone behind.
+<<char_expr("noel", "huh_frown")>>
 
+<<char_expr("estelle", "angry_talk2")>>
 Estelle: You were literally talking about racing us five minutes ago.
+<<char_expr("estelle", "angry2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: That was different.
+<<char_expr("noel", "neu_frown")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: We can start with an easier run. There's no reason to rush.
+<<char_expr("rei", "neu1")>>
 
 Nar: Rei adjusts one of his gloves before looking back toward the slope.
 Nar: He seems perfectly comfortable here, as though the mountain is a familiar place to him.
 
 {$player_name}: You seem pretty experienced.
 
+<<char_expr("rei", "talk1")>>
 Rei: I've had enough practice.
+<<char_expr("rei", "neu_smile1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Oh, come on. Don't be modest. Let's see what you've got.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: You want me to go first?
+<<char_expr("rei", "neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Obviously.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk2")>>
 Estelle: Please don't encourage him.
+<<char_expr("estelle", "angry2")>>
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: I don't mind.
+<<char_expr("rei", "sof_smile1")>>
 
-<<cg("rei_snowboard")>>
+<<char_hide("all")>>
+<<cg("cg_rei_snowboard")>>
 
 Nar: Rei steps onto his snowboard and pushes off, moving down the slope with an ease that makes the whole thing look considerably simpler than it probably is.
 Nar: His movements are controlled and deliberate, each turn flowing naturally into the next.
@@ -572,6 +793,7 @@ Nar: I remain at the top for a moment, watching the three of them gradually make
 
 Nar: Rei is already waiting near the bottom. Noel is doing his best to catch up, while Estelle trails behind, seemingly much less concerned about the competition.
 
+<<cg("none")>>
 <<jump snowboardingScene2>>
 ===
 __PrivCrochet_colorID: 2
@@ -638,16 +860,21 @@ Nar: I let out a long, defeated sigh before looking up.
 
 Nar: A familiar figure stands a short distance away, watching me.
 
+<<char_show("rei", "neu1", "center")>>
 Nar: Rei.
 
+<<char_expr("rei", "nar_smile1")>>
 Nar: He's been standing there for who knows how long, his snowboard tucked beneath one arm. His expression is difficult to read, though there's something faintly amused about the way he's looking at me.
 
 Nar: ...Is he enjoying this?
 
 Nar: I scoff quietly and push myself upright, brushing the snow from my jacket.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Are you alright, mon flocon?
+<<char_expr("rei", "sof_smile1")>>
 
+<<char_hide("all")>>
 <<cg("cg_rei_stare")>>
 Nar: Before I can respond, Rei approaches and stops directly in front of me.
 
@@ -657,7 +884,7 @@ Rei: It's been a while, hasn't it?
 
 Rei: I noticed you were having some trouble getting down the trail.
 
-Mar: *Oh.* So he was watching.
+Nar: [i]Oh.[/i] So he was watching.
 
 {$player_name}: Yeah. I'm still trying to remember how everything works.
 
@@ -688,20 +915,27 @@ Nar: He brushes a few loose clumps of snow from my scarf, taking his time as tho
 Nar: Unlike Noel, who seems determined to conquer the entire mountain in one afternoon, Rei doesn't appear to be in any particular rush.
 
 <<cg("none")>>
+<<char_show("rei", "sof_smile1", "center")>>
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: How does that feel?
+<<char_expr("rei", "sof_smile1")>>
 
 {$player_name}: Better, I think...
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Then take your time.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: He gives me a small, reassuring pat on the shoulder before stepping a little farther down the slope.
 
+<<char_expr("rei", "talk1")>>
 Rei: Come on. I'll stay with you.
+<<char_expr("rei", "neu_smile1")>>
 
 Nar: Wait.
 
-Nar: *Mon flocon?*
+Nar: [i]Mon flocon?[/i]
 
 Nar: What did he just call me?
 
@@ -719,47 +953,66 @@ Nar: I shift my weight to one side, attempting to remember the movements I used 
 
 Nar: My board catches an uneven patch of snow.
 
+<<char_expr("rei", "nar_neu1")>>
 {$player_name}: W-WOAH, WOAH, WOAH—!
 
 Nar: My balance disappears almost immediately.
 
 Nar: Before I can repeat my previous performance, a pair of gloved hands catches my arms.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: There, there.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: Rei steadies me, his grip firm enough to keep me upright without pulling me off balance.
 
+<<char_expr("rei", "talk1")>>
 Rei: You're leaning too far back.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: I am?
 
+<<char_expr("rei", "talk1")>>
 Rei: A little. You're anticipating the fall before it even happens.
+<<char_expr("rei", "neu1")>>
 
 Nar: He looks down at my feet, then back at me.
 
+<<char_expr("rei", "talk1")>>
 Rei: Try looking where you want to go instead of staring at your board.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: That's easier said than done...
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: I know.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: There's a faint smile on his face.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: But you'll get there.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: He takes a moment to check that my footing is secure before slowly releasing my arms.
 
+<<char_expr("rei", "talk1")>>
 Rei: Ready?
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: I suppose...
 
+<<char_expr("rei", "talk1")>>
 Rei: Good. Follow my movements.
+<<char_expr("rei", "neu_smile1")>>
 
 Nar: He positions himself just ahead of me, demonstrating a small turn with practiced ease.
 
 Nar: I imitate him, clumsily shifting my weight from one edge of the board to the other.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: That's it. A little more pressure on your front foot.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: I follow his instructions.
 
@@ -767,20 +1020,27 @@ Nar: This time, my board turns without sending me tumbling into the snow.
 
 {$player_name}: Oh!
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: See?
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: His expression brightens ever so slightly.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: You managed it.
+<<char_expr("rei", "sof_smile1")>>
 
 {$player_name}: I did!
 
 Nar: For some reason, his quiet approval makes the little achievement feel much more rewarding than it should.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Again?
+<<char_expr("rei", "sof_smile1")>>
 
 {$player_name}: Again.
 
+<<char_hide("all")>>
 Nar: And so, we continue down the slope.
 
 Nar: Every few seconds, Rei glances over to make sure I'm still following. He adjusts his pace whenever I fall behind, never once seeming impatient.
@@ -795,7 +1055,7 @@ Nar: I can't quite explain why my face feels warmer than it should.
 <<jump snowboardingScene3(3)>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 4829,513
+__PrivCrochet_position: 4830,510
 __PrivCrochet_tags: 
 title: snowboardingScene3(2)
 ---
@@ -806,84 +1066,141 @@ Nar: As I reach the bottom of the slope, I lean forward to unfasten my back foot
 Nar: Hm? Was that Noel I just saw?
 
 <<bg("bg_slope2")>>
+<<char_show("noel", "confi", "left")>>
+<<char_show("rei", "neu1", "right")>>
+
+<<char_expr("noel", "neu_talk")>>
 Noel: Yo, whitehead.
+<<char_expr("noel", "confi")>>
 
 Nar: Noel casually throws an arm over Rei's shoulder.
 
+<<char_expr("rei", "nar_neu1")>>
 Nar: Rei's posture stiffens almost imperceptibly.
 
 Rei: ...
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Rei.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "nar_talk1")>>
 Rei: Yes?
+<<char_expr("rei", "nar_neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: How about another run? You and me.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: A race?
+<<char_expr("rei", "neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Unless you're chickening out?
+<<char_expr("noel", "confi")>>
 
 Nar: Noel flashes him a mischievous grin, clearly hoping to get a reaction.
 
+<<char_expr("rei", "nar_talk1")>>
 Rei: Is that so?
+<<char_expr("rei", "nar_neu1")>>
 
+<<char_move("noel", "center")>>
+<<char_show("estelle", "angry2", "left")>>
+<<char_expr("estelle", "angry_talk2")>>
 Estelle: Noel, you literally fell over on the first slope.
+<<char_expr("estelle", "angry2")>>
 
 Nar: Estelle approaches them, carrying her snowboard under one arm. Her expression suggests she's already regretting coming along.
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Nuh-uh-uh! That was a warm-up!
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: You were sitting in the snow for five minutes.
+<<char_expr("estelle", "neu2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Tactical recovery.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "neu1")>>
 Rei: ...
 
+<<char_expr("rei", "talk1")>>
 Rei: I don't mind.
+<<char_expr("rei", "neu1")>>
 
 Nar: Rei adjusts the cuff of his glove, looking toward the higher slopes.
 
+<<char_expr("rei", "nar_talk1")>>
 Rei: Though, I can't promise I'll go easy on you.
+<<char_expr("rei", "nar_smile1")>>
 
 Nar: He turns back toward Noel with a polite smile.
 
 Nar: It's a subtle expression, almost courteous. Yet something about it makes me wonder whether he's actually taking the challenge seriously.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Now we're talking!
+<<char_expr("noel", "confi")>>
 
 Nar: Noel's grin widens, seemingly delighted to have found someone willing to entertain his antics.
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: I genuinely don't understand where he gets all that energy.
+<<char_expr("estelle", "neu2")>>
 
 {$player_name}: I think they're having fun.
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: Unfortunately, that's exactly what I'm worried about.
+<<char_expr("estelle", "neu2")>>
 
 Nar: Rei gives us a brief wave before following Noel toward the starting point.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Try to keep up, old man!
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: I'm fairly certain you're younger than me.
+<<char_expr("rei", "neu_smile1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: DETAILS!
+<<char_expr("noel", "confi")>>
 
+<<char_hide("noel")>>
+<<char_hide("rei")>>
 Nar: Their voices gradually disappear into the distance.
 
 Nar: I watch as they make their way toward the starting line.
 
+<<char_move("estelle", "center")>>
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: Well. That should be interesting.
+<<char_expr("estelle", "neu2")>>
 
 {$player_name}: You don't think Noel can win?
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: I think Noel is perfectly capable of winning.
+<<char_expr("estelle", "neu2")>>
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: I'm just not sure he understands what he's getting himself into.
+<<char_expr("estelle", "neu2")>>
 
 Nar: She gives a small shrug before turning toward the nearby benches.
 
+<<char_expr("estelle", "neu_talk2")>>
 Estelle: Come on. Let's sit down to watch him embarrass himself.
+<<char_expr("estelle", "neu2")>>
 
+<<char_hide("all")>>
 <<jump snowboardingScene3(4)>>
 ===
 __PrivCrochet_colorID: 0
@@ -891,134 +1208,245 @@ __PrivCrochet_position: 5777,529
 __PrivCrochet_tags: 
 title: snowboardingScene4
 ---
+<<char_show("estelle", "neu1", "left")>>
+<<char_show("noel", "confi", "center")>>
+
+<<char_expr("noel", "neu_talk")>>
+<<char_expr("estelle", "sur1")>>
 Noel: I'M BACK!
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: Ughh...
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You know, I could really use some appreciation around here.
+<<char_expr("noel", "neu_frown")>>
 
 Nar: Noel drops into the seat across from us and sets his rented snowboard against the table, looking thoroughly pleased with himself. His cheeks are flushed from the cold, and he seems almost too energetic for someone who has just spent the last several minutes racing down a mountain.
 
 {$player_name}: You look pretty proud of yourself.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: As I should be. That was an incredible performance.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
+<<char_expr("noel", "neu_frown")>>
 Estelle: You fell twice.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Those were strategic adjustments.
+<<char_expr("noel", "neu")>>
 
+<<char_expr("estelle", "angry_talk1")>>
+<<char_expr("noel", "huh")>>
 Estelle: And you landed on your face.
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: A strategic adjustment to the snow.
+<<char_expr("noel", "confi")>>
 
 Nar: I snort, unable to hold back a laugh. Noel glances at me triumphantly, as though he's finally found someone willing to appreciate his talent.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: See? At least someone gets it.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
+<<char_expr("noel", "neu_frown")>>
 Estelle: Unfortunately, I do.
+<<char_expr("estelle", "neu1")>>
 
+<<char_show("rei", "neu2", "right")>>
 Nar: Rei follows shortly afterward, carrying a few hot drinks. Unlike Noel, he looks hardly out of breath. He sets them down on the table before taking the empty seat beside us.
 
+<<char_expr("rei", "sof_talk2")>>
 Rei: Here. I thought you might want something warm.
+<<char_expr("rei", "sof_smile2")>>
 
 {$player_name}: Ohh it's hot chocolate, thank you, Rei!
 
+<<char_expr("rei", "sof_talk2")>>
 Rei: Of course.
+<<char_expr("rei", "sof_smile2")>>
 
 Nar: I wrap both hands around the cup, letting its warmth seep into my fingers.
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Did you get anything for me?
+<<char_expr("noel", "huh")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: They're on the table.
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You're a lifesaver.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk1")>>
+<<char_expr("noel", "neu_frown")>>
 Estelle: How unfortunate that we're all responsible for keeping you alive.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: I feel so appreciated.
+<<char_expr("noel", "huh_frown")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: You should. We're making quite an effort.
+<<char_expr("rei", "nar_smile2")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Wow. Betrayal from both sides.
+<<char_expr("noel", "ang_frown")>>
 
+<<char_expr("rei", "neu_smile2")>>
 Nar: Rei takes a seat, seemingly unfazed by Noel's complaints. There's a faint smile on his face as he reaches for his own drink.
 
 Nar: It's strangely easy to fall into moments like this. Noel fills every silence he can find, Estelle makes sure he never gets too comfortable, and Rei occasionally adds just enough to keep the conversation going.
 
 Nar: Somehow, it works.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Anyway, you guys missed the best part.
+<<char_expr("noel", "neu")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: We watched the entire thing.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You watched the race. You didn't experience the race.
+<<char_expr("noel", "confi")>>
 
 {$player_name}: Is there a difference?
 
+<<char_expr("noel", "neu_talk")>>
 Noel: A massive one. You see, there's a lot more to snowboarding than just going downhill.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk1")>>
+<<char_expr("noel", "neu_frown")>>
 Estelle: Apparently, there's also a lot more to it than actually winning.
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Can you let me finish?
+<<char_expr("noel", "ang_frown")>>
 
 Nar: Noel leans forward, gesturing animatedly as he begins recounting his version of the race. With every retelling, the details become a little more elaborate.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: So… as I encountered this narrow path while I took the short cut, I shifted my balance so that I cut through the trees. Then, I jumped onto this ramp and flew into the sky, leaving Rei so many…so many feet behind!
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "sur1")>>
+<<char_expr("rei", "nar_neu2")>>
 Nar: He spreads his arms to demonstrate just how far he supposedly flew, nearly knocking over his drink in the process.
 
-Estelle: He won, retard.
+<<char_expr("estelle", "angry_talk1")>>
+<<char_expr("noel", "huh")>>
+Estelle: He won, idiot.
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Dude, cut me some slack.
+<<char_expr("noel", "huh_frown")>>
 
 {$player_name}: I think you might've left out the part where Rei caught up to you.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: That's not important to the story.
+<<char_expr("noel", "neu_frown")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: I wouldn't say that.
+<<char_expr("rei", "neu2")>>
 
 Nar: Rei takes another sip of his drink, his expression almost perfectly neutral.
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Oh, come on. You're supposed to be humble about it.
+<<char_expr("noel", "huh_frown")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: I am.
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: That's not what humble means!
+<<char_expr("noel", "ang")>>
 
+<<char_expr("estelle", "neu_talk1")>>
+<<char_expr("noel", "ang_frown")>>
 Estelle: I think he's doing a pretty good job of letting you embarrass yourself.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "neu_frown")>>
 Nar: I laugh again, while Noel sinks back into his seat with an exaggerated sigh.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: I can't believe I came back here expecting support.
+<<char_expr("noel", "neu_frown")>>
 
+<<char_expr("rei", "nar_talk2")>>
 Rei: Noel's fast, not fast enough.
+<<char_expr("rei", "nar_smile2")>>
 
+<<char_expr("noel", "ang")>>
+<<char_expr("rei", "neu_smile2")>>
 Nar: He says it so casually that it takes me a moment to register the remark. Estelle lets out a quiet laugh, and even Rei's expression shifts into something faintly amused.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You know what? Rematch. Tomorrow.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: If you want.
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Don't sound so confident.
+<<char_expr("noel", "ang_frown")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: I'm not.
+<<char_expr("rei", "nar_smile2")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: You really are making this too easy for him.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "neu")>>
 Nar: Noel looks between the two of them, apparently realizing that neither is going to take his side. He turns to me instead.
 
+<<char_expr("noel", "huh_talk")>>
 Noel: {$player_name}?
+<<char_expr("noel", "huh")>>
 
 {$player_name}: What?
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You're on my team, right?
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "neu_smile2")>>
+<<char_expr("estelle", "neu1")>>
 Nar: I glance at Rei, then at Estelle, both of whom seem rather entertained by the situation.
 
 {$player_name}: I'll think about it.
- 
+
+<<char_expr("noel", "huh_talk")>>
 Noel: That's not an answer!
-<<endif>>
+<<char_expr("noel", "ang")>>
+
+<<char_hide("all")>>
+
 <<jump recap>>
 ===
 __PrivCrochet_colorID: 0
@@ -1031,44 +1459,66 @@ Nar: The two of us make our way toward a less crowded section of the mountain.
 
 Nar: Unlike the main slopes, this area is relatively quiet. A few snowboarders pass by occasionally, but most of the trail remains empty.
 
+<<char_show("rei", "neu1", "center")>>
+<<char_expr("rei", "talk1")>>
 Rei: This should be better.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: It's certainly less intimidating.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: That's the idea.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: He places his snowboard on the snow and turns toward me.
 
+<<char_expr("rei", "talk1")>>
 Rei: Before anything else, let's work on your stance.
+<<char_expr("rei", "neu1")>>
 
 Nar: He demonstrates, positioning his feet and bending his knees slightly.
 
+<<char_expr("rei", "talk1")>>
 Rei: Keep your knees relaxed. Don't lock them.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: Like this?
 
+<<char_expr("rei", "talk1")>>
 Rei: A little more.
+<<char_expr("rei", "neu1")>>
 
 Nar: I adjust my position.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Better.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: Rei circles around me, examining my posture.
 
+<<char_expr("rei", "nar_talk1")>>
 Rei: Your weight is too far back. You're relying on your heels whenever you feel unsteady.
+<<char_expr("rei", "nar_neu1")>>
 
 {$player_name}: Is that bad?
 
+<<char_expr("rei", "talk1")>>
 Rei: It makes it harder to control your direction.
+<<char_expr("rei", "neu1")>>
 
 Nar: He gestures toward my front foot.
 
+<<char_expr("rei", "talk1")>>
 Rei: Try distributing your weight more evenly. You're hiding, that's what makes you fall.
+<<char_expr("rei", "neu1")>>
 
 Nar: He moves a few steps away and steps on his own snowboard binding, positioning himself on his board.
 
+<<char_expr("rei", "talk1")>>
 Rei: Watch carefully.
+<<char_expr("rei", "neu_smile1")>>
 
+<<char_hide("rei")>>
 Nar: With a small push, Rei glides forward.
 
 Nar: His movements are almost effortless.
@@ -1081,28 +1531,39 @@ Nar: Wow... he hasn't even lost his balance.
 
 {$player_name}: That's so cool.
 
+<<char_show("rei", "sof_smile1", "center")>>
+<<char_expr("rei", "sof_talk1")>>
 Rei: It's mostly practice.
+<<char_expr("rei", "sof_smile1")>>
 
 {$player_name}: Mostly?
 
+<<char_expr("rei", "talk1")>>
 Rei: And a little patience.
+<<char_expr("rei", "neu_smile1")>>
 
 Nar: He returns to my side.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Your turn.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: I take a breath before pushing off.
 
+<<char_expr("rei", "nar_neu1")>>
 Nar: I follow his instructions, shifting my weight forward. Holy---!! I'm going down too fast!!
 
+<<char_expr("rei", "talk1")>>
 Rei: There--
 
+<<char_hide("all")>>
 <<cg("cg_rei_catch")>>
 Nar: He catches my shoulders and steadies me.
 
 Rei: You learn quickly.
 
 {$player_name}: I did?
+
 Rei: You did.
 
 Rei: Since you are going down fast, that means you learned to shift your weight onto your front foot.
@@ -1114,145 +1575,216 @@ Rei: See? You're getting the hang of it.
 Nar: I glance toward him, still a little surprised.
 
 <<cg("none")>>
+<<char_show("rei", "neu1", "center")>>
+
 {$player_name}: How long did it take you to get this good?
 
+<<char_expr("rei", "nar_neu1")>>
 Rei: ...
 
 Nar: He looks down at his snowboard.
 
+<<char_expr("rei", "talk1")>>
 Rei: Quite a while.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: Did you start when you were little?
 
+<<char_expr("rei", "talk1")>>
 Rei: When I was a teenager, yes.
+<<char_expr("rei", "neu1")>>
 
 Nar: He adjusts one of his bindings.
 
 {$player_name}: Oh! So you've been doing this for years?
 
+<<char_expr("rei", "talk1")>>
 Rei: More or less.
+<<char_expr("rei", "neu1")>>
 
 Nar: He says it casually, as though it's an insignificant detail.
 
+<<char_expr("rei", "talk1")>>
 Rei: They had a rather particular idea of how I should spend my time.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: What do you mean?
 
+<<char_expr("rei", "nar_talk1")>>
 Rei: It's my parents. Lessons. Competitions. Training schedules.
+<<char_expr("rei", "nar_neu1")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: There was always something I was expected to improve on.
+<<char_expr("rei", "neu1")>>
 
 Nar: He gives a small shrug.
 
+<<char_expr("rei", "talk1")>>
 Rei: I suppose they wanted me to become well-rounded.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: That sounds exhausting.
 
+<<char_expr("rei", "talk1")>>
 Rei: It could be.
+<<char_expr("rei", "nar_neu1")>>
 
 Nar: For a moment, his expression becomes distant.
 
+<<char_expr("rei", "nar_talk1")>>
 Rei: At first, I didn't particularly enjoy it.
+<<char_expr("rei", "nar_neu1")>>
 
 {$player_name}: Really? You?
 
+<<char_expr("rei", "talk1")>>
 Rei: What makes that so surprising?
+<<char_expr("rei", "neu_smile1")>>
 
 {$player_name}: I don't know. You seem like you were born knowing how to snowboard.
 
+<<char_expr("rei", "sof_smile1")>>
 Nar: A quiet chuckle escapes him.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: I assure you, I wasn't.
+<<char_expr("rei", "sof_smile1")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: I fell quite often when I started.
+<<char_expr("rei", "neu_smile1")>>
 
 {$player_name}: Now I feel better about myself.
 
+<<char_expr("rei", "talk1")>>
 Rei: You shouldn't. I was considerably worse.
+<<char_expr("rei", "nar_smile1")>>
 
 Nar: He looks toward the mountains.
 
+<<char_expr("rei", "talk1")>>
 Rei: Eventually, though, I started enjoying it.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: What changed?
 
+<<char_expr("rei", "talk1")>>
 Rei: I'm not entirely sure.
+<<char_expr("rei", "neu1")>>
 
 Nar: He pauses, watching a distant snowboarder make their way down the slope.
 
+<<char_expr("rei", "talk1")>>
 Rei: I think I began to appreciate having something that required my full attention.
+<<char_expr("rei", "neu1")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: When you're on the mountain, there's very little room to think about anything else.
+<<char_expr("rei", "neu1")>>
 
+<<char_expr("rei", "talk1")>>
 Rei: You pay attention to the snow, the slope, your balance... everything happening right in front of you.
+<<char_expr("rei", "neu1")>>
 
 Nar: His gaze follows the distant figure until they disappear behind the trees.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: It's quiet.
+<<char_expr("rei", "neu1")>>
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: I like that.
+<<char_expr("rei", "sof_smile1")>>
 
 {$player_name}: So snowboarding became your own thing?
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Something like that.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: He looks back at me.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: What about you?
+<<char_expr("rei", "sof_smile1")>>
 
 {$player_name}: Me?
 
+<<char_expr("rei", "talk1")>>
 Rei: You mentioned you used to snowboard more often.
+<<char_expr("rei", "neu1")>>
 
 {$player_name}: Yeah. I used to go with my family sometimes.
 
 {$player_name}: I guess I just stopped after a while.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Then perhaps it's time to pick it up again.
+<<char_expr("rei", "sof_smile1")>>
 
 {$player_name}: Maybe.
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: You don't have to become particularly good at it.
+<<char_expr("rei", "sof_smile1")>>
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: It's enough to enjoy yourself.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: He says it with such certainty that I find myself nodding.
 
 Nar: For someone who seems so accomplished at everything, it's a surprisingly simple way of looking at things.
 
+<<char_expr("rei", "talk1")>>
 Rei: Ready for another attempt?
+<<char_expr("rei", "neu_smile1")>>
 
 {$player_name}: You're not going to let me rest, are you?
 
+<<char_expr("rei", "talk1")>>
 Rei: I thought you wanted to improve.
+<<char_expr("rei", "nar_smile1")>>
 
 {$player_name}: I do!
 
+<<char_expr("rei", "sof_talk1")>>
 Rei: Then let's try again.
+<<char_expr("rei", "sof_smile1")>>
 
 Nar: He takes his position beside me, waiting until I'm ready.
 
+<<char_hide("all")>>
 Nar: And once again, we make our way down the mountain together.
-
-<<endif>>
 <<jump recap>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 5333,524
+__PrivCrochet_position: 5333,522
 __PrivCrochet_tags: 
 title: snowboardingScene3(4)
 ---
+<<char_show("estelle", "neu1", "center")>>
+
 {$player_name}: Whoa...
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: Hm?
+<<char_expr("estelle", "neu1")>>
 
 {$player_name}: Rei's actually really good.
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: You're only noticing that now?
+<<char_expr("estelle", "neu1")>>
 
 {$player_name}: I mean, I knew he could snowboard, but I didn't expect him to be THAT good.
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: You know...
+<<char_expr("estelle", "neu1")>>
+
+<<char_hide("all")>>
 
 <<cg("estelle_stare")>>
 
@@ -1337,7 +1869,7 @@ Nar: Our attention returning to the two figures returning back to the starting p
 <<jump snowboardingScene4>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 6131,203
+__PrivCrochet_position: 6126,196
 __PrivCrochet_tags: 
 title: recap
 ---
@@ -1345,26 +1877,47 @@ Nar: Later that afternoon, we spend some time exploring the little resort. There
 
 Nar: We eventually settle on lunch at a little café nearby. Nothing particularly fancy—just sandwiches and hot tea, though the prices are a little painful considering my current budget. I probably should've expected that from a resort, but somehow I always underestimate how expensive everything is going to be.
 
+<<char_show("noel", "confi", "right")>>
+<<char_show("estelle", "neu1", "left")>>
 Nar: Noel, naturally, seems to have no problem with the cost of my meal. He keeps reaching over to steal bites from my plate whenever I'm not paying attention, occasionally pretending he has no idea what I'm talking about when I catch him.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: What? I'm just making sure yours tastes good.
+<<char_expr("noel", "neu")>>
 
 Nar: You have your own.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: And yours tastes better.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry1")>>
 Nar: He winks... yikes.
 
+<<char_expr("estelle", "angry_talk1")>>
+<<char_expr("noel", "neu_frown")>>
 Estelle: Hmm...That's because you keep stealing hers instead of eating your own.
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Sharing is caring, Estelle.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
+<<char_expr("noel", "neu")>>
 Estelle: That's not what sharing means.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: You're awfully invested in my lunch habits.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk1")>>
+<<char_expr("noel", "huh_frown")>>
 Estelle: I'm invested in making sure you don't finish hers before she gets to eat.
+<<char_expr("estelle", "angry1")>>
 
+<<char_hide("all")>>
 Nar: I can't help laughing. Those two are surprisingly comfortable around each other, despite how differently they approach just about everything. Noel is the sort of person who can turn practically any situation into a joke, while Estelle prefers to think things through before entertaining his nonsense. Well, most of the time.
 
 Nar: Estelle and I have known each other long before university. We've been friends since childhood, and even after ending up at the same university, she's remained one of the few people I can spend hours with without feeling the need to fill every silence. We're both upperclassmen now, majoring in medicine, though I occasionally feel like Estelle is always one step ahead of me. She's constantly sharing her notes, explaining things I don't understand, and giving me impromptu lessons before exams. And I appreciate her so much for that! No, seriously.
@@ -1383,33 +1936,58 @@ Nar: Most of my interactions with him are rather brief. He's always polite, comp
 
 Nar: Which is why I'm a little curious about what he's like outside that familiar environment. Surely there's more to him than research papers, psychology books, and that ever-present look of knowing exactly what he's doing.
 
+<<char_show("noel", "confi", "right")>>
+<<char_show("estelle", "neu1", "left")>>
+<<char_expr("noel", "neu_talk")>>
 Noel: Hey. Look at this.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "sur1")>>
 Nar: Noel stops in front of a souvenir display, holding up a rather ridiculous reindeer hat. It has little antlers sticking out from the top and a bright red nose sewn onto the front. Honestly, it looks more like something you'd find at a Christmas party than a ski resort.
 
+<<char_expr("estelle", "angry_talk1")>>
 Estelle: You're not seriously considering buying that.
+<<char_expr("estelle", "angry1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Why not? It's perfect.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: Perfect for what?
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: For Rei, obviously.
+<<char_expr("noel", "confi")>>
 
 Nar: He turns the hat around, examining it from every angle before looking between Estelle and me with an increasingly mischievous expression.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Imagine him wearing this. Just imagine it.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "sur1")>>
 Estelle: ...
 
 Nar: Estelle stares at the hat for a moment. I can practically see her considering the possibility, weighing the entertainment value against whatever little sense of responsibility she has left.
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: Actually, that might be worth the money.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: See? You get it.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
+<<char_expr("noel", "huh_frown")>>
 Estelle: I didn't say I'd pay for it.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Nobody asked you to.
+<<char_expr("noel", "confi")>>
 
 Nar: I think I'm already sold on the idea. Rei is usually so put-together, always speaking in that calm, measured way of his. Even when Noel tries to get a reaction out of him, he rarely seems particularly bothered. Seeing him in something so utterly ridiculous would be a nice change of pace.
 
@@ -1417,58 +1995,104 @@ Nar: I'd really like to see that side of him. The thought alone is enough to mak
 
 Nar: We end up buying it. Noel insists on carrying the hat himself, apparently treating it like some kind of important mission. Estelle, meanwhile, seems perfectly content to let him handle the theatrics, although I catch her glancing at the hat more than once.
 
+<<char_move("noel", "center")>>
+<<char_show("rei", "neu2", "right")>>
 Nar: By the time Rei returns, Noel has already hidden it behind his back. Estelle stands beside him, looking suspiciously innocent. I'm not sure either of them is particularly convincing.
 
+<<char_expr("rei", "nar_talk2")>>
 Rei: Is something going on?
+<<char_expr("rei", "nar_neu2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Nothing at all. We just got you a little souvenir.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: For me?
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: A little token of our appreciation. Go on.
+<<char_expr("noel", "confi")>>
 
 Nar: Noel finally reveals the hat, holding it out with an exaggeratedly grand gesture.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: A gift from all of us. You have to try it.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "nar_neu2")>>
 Rei: ...A reindeer?
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: A very distinguished one, apparently.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: I see. And what exactly am I supposed to do with this?
+<<char_expr("rei", "neu2")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Wear it, obviously.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "nar_talk2")>>
 Rei: How could I have missed that?
+<<char_expr("rei", "nar_smile2")>>
 
 Nar: Rei looks at the hat for a moment, then at the three of us. I expect him to politely decline, or at least give us one of those faint, amused smiles before finding an excuse to avoid wearing it.
 
+<<char_expr("rei", "talk2")>>
 Rei: Well, I wouldn't want to disappoint my generous benefactors.
+<<char_expr("rei", "neu_smile2")>>
 
+<<char_expr("noel", "huh")>>
+<<char_expr("estelle", "sur1")>>
 Nar: To my surprise, he actually puts it on.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: HA! I knew you'd wear it!
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: It suits you.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: Does it?
+<<char_expr("rei", "neu_smile2")>>
 
+<<char_expr("estelle", "neu_talk1")>>
 Estelle: Quite a convincing reindeer.
+<<char_expr("estelle", "neu1")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: That's the spirit! Give us a smile, Rudolph.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk2")>>
 Rei: I'm afraid I wasn't aware that was part of the arrangement.
+<<char_expr("rei", "nar_smile2")>>
 
 Nar: He adjusts one of the little antlers, looking perfectly composed despite the ridiculous red nose sitting just above his forehead. Somehow, that makes it even funnier.
 
+<<char_expr("noel", "confi")>>
+<<char_expr("estelle", "neu1")>>
 Nar: I can't stop myself from laughing. Rei glances over at me, and for a moment, I wonder whether he's finally decided he's had enough of our teasing.
 
+<<char_expr("rei", "sof_talk2")>>
 Rei: Am I that amusing?
+<<char_expr("rei", "sof_smile2")>>
 
 Nar: A little.
 
+<<char_expr("rei", "sof_talk2")>>
 Rei: I'll take that as a compliment, then.
+<<char_expr("rei", "sof_smile2")>>
 
+<<char_hide("noel")>>
+<<char_hide("estelle")>>
+<<char_move("rei", "center")>>
 Nar: He says it so casually that I almost laugh again. It's strange seeing him like this. Most of the time, I know Rei as the psychology research assistant who always seems to have everything under control. I suppose I've gotten used to seeing him in that particular light.
 
 Nar: But here he is, standing in the middle of a resort with a ridiculous reindeer hat on his head, entertaining our nonsense without much complaint. It makes me wonder what else I haven't gotten to see.
@@ -1481,14 +2105,19 @@ Nar: Then again, perhaps I'm overthinking it.
 
 Nar: For now, I'm just glad he seems to be having fun. It's nice seeing everyone together like this, without worrying about university assignments, deadlines, or whatever else we'll have to deal with once the break is over.
 
+<<char_expr("rei", "sof_talk2")>>
 Rei: Something on your mind?
+<<char_expr("rei", "sof_smile2")>>
 
 Nar: Hm? Oh, nothing.
 
+<<char_expr("rei", "sof_talk2")>>
 Rei: Is that so?
+<<char_expr("rei", "sof_smile2")>>
 
 Nar: He gives me a small smile, the reindeer antlers bobbing slightly as he turns away.
 
+<<char_hide("all")>>
 Nar: ...I really don't think I'm going to get used to that hat.
 
 <<jump cabinScene>>
@@ -1498,7 +2127,7 @@ __PrivCrochet_position: 7676,305
 __PrivCrochet_tags: 
 title: secretRei
 ---
-`<<bg("cabin_hallway_night")>>`
+<<bg("cabin_hallway_night")>>
 Nar: ...I can barely sleep. Maybe it's my disrupted sleep schedule finally catching up with me. My throat feels dry. Perhaps I should go get some water?
 
 Nar: Wow, it's the first time I wake up somewhere unfamiliar. The unfamiliar ceiling, the faint glow of the bedside lamp, and the sound of the wind outside the window slowly bring me back to my senses.
@@ -1513,59 +2142,82 @@ Nar: Huh?
 
 Nar: I thought everyone had already gone to sleep.
 
-`<<bg("bg_cabin_hallway")>>`
+<<bg("bg_cabin_hallway")>>
 
 Nar: As I descend the stairs, I notice someone sitting on the couch.
 
 {$player_name}: Rei?
 
+<<char_show("rei", "nar_neu", "center")>>
 Nar: He's leaning forward, his elbows resting on his knees and his hands cupping his face. A glass of water sits on the coffee table, beside a small container of medication. He looks rather disheveled and exhausted.
 
 Nar: He doesn't seem to notice me...
 
 {$player_name}: ...Rei?
 
+<<char_expr("rei", "neu")>>
 Nar: He finally looks up at me.
 
+<<char_expr("rei", "talk")>>
 Rei: {$player_name}?
+<<char_expr("rei", "neu")>>
 
 Nar: He sounds a little surprised.
 
+<<char_expr("rei", "talk")>>
 Rei: You're not supposed to be up this late.
+<<char_expr("rei", "neu")>>
 
 {$player_name}: I was just getting some water.
 
+<<char_expr("rei", "talk")>>
 Rei: I see.
+<<char_expr("rei", "neu")>>
 
 Nar: He glances at the glass on the table, then back at me.
 
+<<char_expr("rei", "talk")>>
 Rei: Couldn't sleep?
+<<char_expr("rei", "neu")>>
 
 {$player_name}: I could ask you the same thing. Why aren't you sleeping?
 
+<<char_expr("rei", "nar_neu")>>
 Nar: He remains silent for a while before finally mumbling.
 
+<<char_expr("rei", "nar_talk")>>
 Rei: Fair enough.
+<<char_expr("rei", "neu")>>
 
+<<char_hide("rei")>>
 Nar: Rei gets up, approaches the kitchen, grabs a glass, and fills it with water. The refrigerator hums softly in the background.
 
 Nar: My eyes narrow.
 
 {$player_name}: What are you doing down here?
 
+<<char_show("rei", "neu", "center")>>
+<<char_expr("rei", "talk")>>
 Rei: Nothing in particular.
+<<char_expr("rei", "neu")>>
 
 {$player_name}: You don't look like you're doing nothing.
 
+<<char_expr("rei", "nar_talk")>>
 Rei: I... suppose I was thinking... about something.
+<<char_expr("rei", "nar_neu")>>
 
 {$player_name}: About what?
 
+<<char_expr("rei", "talk")>>
 Rei: Today.
+<<char_expr("rei", "neu")>>
 
 Nar: He returns to the couch and places his glass of water on the table. He leaves a space beside him, inviting me to sit.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: Here you are. I was just thinking that it was a good day.
+<<char_expr("rei", "sof_smile")>>
 
 Nar: I frown at the slight strain in Rei's voice. I sit down beside him and look at my knees, a little surprised by his invitation. My mind, however, keeps wandering back to the medication on the table.
 
@@ -1573,59 +2225,85 @@ Nar: I frown at the slight strain in Rei's voice. I sit down beside him and look
 
 {$player_name}: Rei... y'know, your voice sounds a little strained.
 
+<<char_expr("rei", "nar_talk")>>
 Rei: Not strained. Just...
+<<char_expr("rei", "nar_neu")>>
 
 Nar: He seems to search for the right words.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: It was nice seeing everyone enjoy themselves.
+<<char_expr("rei", "neu_smile")>>
 
 {$player_name}: Even Noel?
 
+<<char_expr("rei", "talk")>>
 Rei: Especially Noel. He was rather determined to make a spectacle of himself.
+<<char_expr("rei", "nar_smile")>>
 
 {$player_name}: That's just how he is.
 
 Nar: I finally pick up the glass and take a few generous gulps of water.
 
+<<char_expr("rei", "sof_smile")>>
 Nar: He must notice how thirsty I am, because his voice softens slightly.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: I'm aware. He's quite famous at my hall. Rather sociable, isn't he? Although I suspect his academic reputation isn't quite as impressive as his social one.
+<<char_expr("rei", "neu_smile")>>
 
 Nar: He is?...
 
 {$player_name}: Ahem... You had fun too, right?
 
+<<char_expr("rei", "sof_talk")>>
 Rei: I did.
+<<char_expr("rei", "sof_smile")>>
 
 {$player_name}: You barely looked like you were trying during that race.
 
+<<char_expr("rei", "talk")>>
 Rei: Was I supposed to in that scenario?
+<<char_expr("rei", "nar_smile")>>
 
 {$player_name}: No, no, but Noel looked like he was fighting for his life trying to get down that black diamond.
 
+<<char_expr("rei", "talk")>>
 Rei: His body control is acceptable. He'll recover eventually.
+<<char_expr("rei", "neu_smile")>>
 
 Nar: I let out a quiet laugh.
 
+<<char_expr("rei", "sof_smile")>>
 Nar: Rei's expression softens slightly as he leans toward me, though I barely notice.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: You did well today, too.
+<<char_expr("rei", "sof_smile")>>
 
 {$player_name}: I literally caught an edge the second I started sliding... My wrists still hurt.
 
+<<char_expr("rei", "talk")>>
 Rei: They probably will for a while.
+<<char_expr("rei", "neu")>>
 
 {$player_name}: You don't have to agree so quickly...
 
+<<char_expr("rei", "talk")>>
 Rei: Hm? Would you prefer I lie?
+<<char_expr("rei", "nar_smile")>>
 
 {$player_name}: A little encouragement wouldn't hurt.
 
+<<char_expr("rei", "talk")>>
 Rei: Then you did [i]wonderfully[/i].
+<<char_expr("rei", "neu_smile")>>
 
 {$player_name}: Now that sounded incredibly forced.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: I'm sorry. I'll practice.
+<<char_expr("rei", "sof_smile")>>
 
 Nar: I shake my head, smiling.
 
@@ -1633,28 +2311,40 @@ Nar: For a while, neither of us says anything. I fidget nervously, trying to thi
 
 {$player_name}: Rei... why did you decide to come? I mean, you aren't really in the same social circle as us, and you seem like you wouldn't have the time to.
 
+<<char_expr("rei", "nar_talk")>>
 Rei: I see. So I'm not particularly interesting company?
+<<char_expr("rei", "nar_smile")>>
 
 {$player_name}: I-I didn't mean it that way!
 
+<<char_expr("rei", "neu_smile")>>
 Nar: He lets out a quiet chuckle before looking toward the fireplace.
 
+<<char_expr("rei", "talk")>>
 Rei: I simply thought it would be a pleasant change of scenery. I've spent quite enough time around the research lab lately. Besides, I'm rather curious to see how the trip turns out.
+<<char_expr("rei", "neu")>>
 
 {$player_name}: Curious?
 
+<<char_expr("rei", "sof_talk")>>
 Rei: I'm glad you came.
+<<char_expr("rei", "sof_smile")>>
 
 Nar: I look over at him.
 
 {$player_name}: To the trip?
 
+<<char_expr("rei", "sof_talk")>>
 Rei: Yes.
+<<char_expr("rei", "sof_smile")>>
 
+<<char_expr("rei", "sof_talk")>>
 Rei: I thought it would be nice to spend some time together outside of campus.
+<<char_expr("rei", "sof_smile")>>
 
 {$player_name}: Well, I'm glad you came too. I've been wanting to hang out with more people and expand my social circle.
 
+<<char_expr("rei", "nar_neu")>>
 Nar: His faint grin suddenly disappears, his gaze lingering on me for a moment. [i]Did... did I say something wrong?[/i]
 
 Nar: I glance toward the coffee table. The small container beside his glass catches my attention.
@@ -1663,7 +2353,9 @@ Nar: I glance toward the coffee table. The small container beside his glass catc
 
 Nar: Rei follows my gaze.
 
+<<char_expr("rei", "nar_talk")>>
 Rei: My medication.
+<<char_expr("rei", "nar_neu")>>
 
 {$player_name}: Oh.
 
@@ -1671,34 +2363,50 @@ Nar: I hesitate. It's melatonin. I look back at him.
 
 {$player_name}: Are you feeling okay?
 
+<<char_expr("rei", "nar_talk")>>
 Rei: I'm fine.
+<<char_expr("rei", "nar_neu")>>
 
 Nar: His answer comes a little too quickly.
 
+<<char_expr("rei", "talk")>>
 Rei: It's something I take occasionally. I've been having some trouble sleeping.
+<<char_expr("rei", "neu")>>
 
 {$player_name}: Is that why you're still awake?
 
+<<char_expr("rei", "nar_talk")>>
 Rei: Partly.
+<<char_expr("rei", "nar_neu")>>
 
 Nar: He gets up and picks up the container, slipping it into his pocket.
 
+<<char_expr("rei", "talk")>>
 Rei: Nothing you need to worry about.
+<<char_expr("rei", "neu")>>
 
 Nar: I'm not entirely sure what to say. He looks tired. More tired than I notice during the day.
 
 {$player_name}: You should get some rest.
 
+<<char_expr("rei", "talk")>>
 Rei: I will.
+<<char_expr("rei", "neu")>>
 
+<<char_expr("rei", "sof_smile")>>
 Nar: He gives me a small, reassuring smile.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: You should, too. It's getting late.
+<<char_expr("rei", "sof_smile")>>
 
 {$player_name}: Right. Goodnight, Rei.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: Goodnight, mon flocon.
+<<char_expr("rei", "sof_smile")>>
 
+<<char_hide("all")>>
 Nar: I start toward the stairs, but something makes me glance back.
 
 Nar: Rei is still downstairs, although I'm not entirely sure what he's doing now.
@@ -1707,12 +2415,10 @@ Nar: Melatonin... Perhaps even overachievers like him occasionally need a little
 
 Nar: I can't help wondering how long he's been dealing with this.
 
-`<<endif>>`
-
 <<jump sleep1>>
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 8072,758
+__PrivCrochet_position: 8072,756
 __PrivCrochet_tags: 
 title: sleep1
 ---
@@ -1721,68 +2427,117 @@ nar: Though I can't shake off the thoughts about Rei, exhaustion got the better 
 nar: [camera shutter clicks] [i]]click--[/i], [i]]click--[/i], [i]]click--[/i]...??? Huh...?
 ===
 __PrivCrochet_colorID: 0
-__PrivCrochet_position: 6473,585
+__PrivCrochet_position: 6472,584
 __PrivCrochet_tags: 
 title: cabinScene
 ---
-<<jump cabinScene1>>
 Nar: By the time we're all settled in the cabin, the sky outside has already turned a deep shade of blue. The windows are fogged around the edges, and the fireplace gives the living room a comfortable warmth that makes it difficult to remember how cold it is outside.
 
+<<char_show("estelle", "neu", "left")>>
+<<char_show("noel", "confi", "center")>>
+<<char_show("rei", "neu", "right")>>
 Nar: We proceed to take off our coats. Noel has somehow claimed the most comfortable spot on the couch, leaning back into it with a satisfied expression, while Estelle sits cross-legged on the rug, checking her phone. Rei, meanwhile, takes the armchair beside the fireplace, looking considerably more relaxed than he does earlier at the resort. And, of course, he takes off the reindeer headband.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: All right. Since we're apparently too tired to do anything productive, I propose a friendly game.
+<<char_expr("noel", "confi")>>
 
 {$player_name}: What kind of game do you have in mind?
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Poker. But with a little twist...
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "nar_talk")>>
+<<char_expr("noel", "huh")>>
 Rei: That sounds suspiciously like something you're going to make up as you go.
+<<char_expr("rei", "nar_neu")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You say that like it's a bad thing. A little spontaneity never hurt anyone.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Okay, the rule is simple. Whoever loses a round has to answer a question or complete a dare. The winner gets to decide.
+<<char_expr("noel", "neu")>>
 
 {$player_name}: And what happens if someone refuses?
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Then they owe everyone an embarrassing confession.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "nar_talk")>>
+<<char_expr("noel", "neu_frown")>>
 Rei: That's awfully convenient. You've already prepared an excuse for when you lose.
+<<char_expr("rei", "nar_smile")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: I'm touched that you think about me so much, Rei.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk")>>
+<<char_expr("noel", "ang_frown")>>
 Rei: It's difficult not to when you're announcing your intentions so loudly.
+<<char_expr("rei", "neu_smile")>>
 
+<<char_expr("estelle", "angry_talk")>>
 Estelle: Can we actually start before this turns into a competition between the two of you?
+<<char_expr("estelle", "angry")>>
 
+<<char_expr("noel", "confi")>>
+<<char_expr("estelle", "neu")>>
 Nar: Estelle finishes shuffling and deals the cards. Noel immediately leans forward to inspect his deck, looking far too pleased with himself for someone who hasn't even played a round yet.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Everyone ready?
+<<char_expr("noel", "confi")>>
 
 {$player_name}: I think so.
 
+<<char_expr("rei", "sof_talk")>>
 Rei: Take your time. There's no need to rush.
+<<char_expr("rei", "sof_smile")>>
 
+<<char_expr("noel", "huh_talk")>>
 Noel: Listen to him. Already giving you advice.
+<<char_expr("noel", "huh")>>
 
+<<char_expr("rei", "talk")>>
 Rei: It's free. You should appreciate it.
+<<char_expr("rei", "nar_smile")>>
 
+<<char_expr("noel", "neu_talk")>>
 Noel: I'll consider it.
+<<char_expr("noel", "neu_frown")>>
 
+<<char_expr("estelle", "neu")>>
+<<char_expr("rei", "neu")>>
+<<char_expr("noel", "neu")>>
 Nar: The first few rounds are surprisingly competitive. Estelle plays cautiously, maintaining her usual composed expression. Noel keeps trying to read everyone's faces, while Rei seems almost unnervingly composed. I can't tell whether he's genuinely good at poker or simply very good at keeping a straight face.
 
 Nar: Unfortunately, I don't seem to have either advantage. My luck sucks.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: You're giving yourself away.
+<<char_expr("noel", "confi")>>
 
 {$player_name}: I'm literally just sitting here.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Exactly. You're thinking too hard.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "talk")>>
 Rei: He's right. You keep flicking your gaze between your cards and the table.
+<<char_expr("rei", "neu_smile")>>
 
+<<char_expr("estelle", "sur")>>
 {$player_name}: Both of you are watching me?!
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Don't worry. I'll be nice to you.
+<<char_expr("noel", "confi")>>
 
 Nar: Noel glances at me with a small, knowing smile before placing his cards down. I narrow my eyes at him, suspicious of whatever he's planning.
 
@@ -1790,17 +2545,28 @@ Nar: Yeah... I'm doomed.
 
 Nar: Of course, I lose the first round. And naturally, Noel is more than happy to take advantage of the opportunity.
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Now, let's see... What should we have you do?
+<<char_expr("noel", "confi")>>
 
+<<char_expr("estelle", "angry_talk")>>
 Estelle: Don't make it too ridiculous.
+<<char_expr("estelle", "angry")>>
 
 Nar: He taps his chin thoughtfully before suddenly snapping his fingers.
 
+<<char_expr("noel", "neu_talk")>>
+<<char_expr("estelle", "sur")>>
+<<char_expr("rei", "nar_neu")>>
 Noel: I've got it! I dare you to impersonate Rei.
+<<char_expr("noel", "confi")>>
 
+<<char_expr("rei", "neu")>>
 {$player_name}: W-Wait, why him?!
 
+<<char_expr("noel", "neu_talk")>>
 Noel: Because I think you've been paying a little too much attention to him. Surely you've picked up a thing or two?
+<<char_expr("noel", "confi")>>
 
 {$player_name}: Okay... here we go.
 
@@ -1811,36 +2577,49 @@ Nar: I stand up to face everyone and begin acting out...
 
     Nar: I straighten my posture and put on my best serious expression. I pretend to hold a pen and a research paper, occasionally nodding to myself and resting a hand against my chin.
 
-    {$player_name}: "Oh, this research paper is quite easy to decipher. My mentor certainly knows how to assign an interesting read. I'd say it's at least a ninety percent match with my expectations."
+    {$player_name}: Oh, this research paper is quite easy to decipher. My mentor certainly knows how to assign an interesting read. I'd say it's at least a ninety percent match with my expectations.
 
+    <<char_expr("rei", "nar_talk")>>
+    <<char_expr("noel", "confi")>>
+    <<char_expr("estelle", "neu")>>
     Rei: Ah...
+    <<char_expr("rei", "neu_smile")>>
 
 <<choice("His surprisingly skilled snowboarding side.")>>
     Nar: Admittedly, Rei is rather impressive on the slopes. He makes snowboarding look almost effortless, as though he barely needs to think about what he's doing.
 
     Nar: I imitate his snowboarding stance, shifting my weight from one side to the other. Of course, my posture is a little off, but I do my best to recreate his relaxed movements and composed expression.
 
-    {$player_name}: "I wasn't even trying when Noel was racing me."
+    {$player_name}: I wasn't even trying when Noel was racing me.
 
+    <<char_expr("noel", "neu_talk")>>
+    <<char_expr("rei", "nar_smile")>>
     Noel: HAHAHA! You're making him sound so arrogant!
+    <<char_expr("noel", "confi")>>
 
 <<choice("His analytical and observant side.")>>
     Nar: Rei has an uncanny habit of noticing the smallest details. Sometimes, I feel like he pays attention to things that the rest of us don't even think twice about.
 
     Nar: I tilt my head slightly, staring straight at Rei as I attempt to recreate his thoughtful expression.
 
-    {$player_name}: "Interesting..."
+    {$player_name}: Interesting...
 
+    <<char_expr("estelle", "neu_talk")>>
+    <<char_expr("rei", "nar_smile")>>
     Estelle: ...That's actually pretty convincing.
+    <<char_expr("estelle", "neu")>>
 
+    <<char_expr("noel", "huh_talk")>>
     Noel: You're making him sound like he's interrogating us!
+    <<char_expr("noel", "confi")>>
+<<jump cabinScene1>>
 ===
 __PrivCrochet_colorID: 2
 __PrivCrochet_position: 7095,747
 __PrivCrochet_tags: 
 title: cabinScene1
 ---
-<<if $snowboard_experience == "beginner">>`
+<<if $snowboard_experience == "beginner">>
     <<jump secretRei>>
 <<else>>
     <<jump sleep1>>

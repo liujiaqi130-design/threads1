@@ -276,5 +276,7 @@
     {"name":"__shd_scribble_bake_outline_8dir","order":1,"path":"shaders/__shd_scribble_bake_outline_8dir/__shd_scribble_bake_outline_8dir.yy",},
     {"name":"__shd_scribble_bake_shadow","order":3,"path":"shaders/__shd_scribble_bake_shadow/__shd_scribble_bake_shadow.yy",},
     {"name":"scribble_fallback_bulletpoint","order":24,"path":"sprites/scribble_fallback_bulletpoint/scribble_fallback_bulletpoint.yy",},
+    {"name":"spr_estelle","order":2,"path":"sprites/spr_estelle/spr_estelle.yy",},
+    {"name":"spr_rei","order":1,"path":"sprites/spr_rei/spr_rei.yy",},
   ],
 }

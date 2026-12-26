@@ -9,45 +9,55 @@ var _y_offset = 350;
 if (IsChatterbox(chatterbox) && text != undefined)
 {
     var _speaker = ChatterboxGetContentSpeaker(chatterbox, 0);
-    var _is_char_speaking = false;
+    var _names = struct_get_names(characters);
 
-    switch (_speaker) {
-        case "Rei":
-            if (current_char_frame < 0 || current_char_frame > 9) current_char_frame = 0;
-            _is_char_speaking = true;
-            break;
-        case "Noel":
-            if (current_char_frame < 10 || current_char_frame > 19) current_char_frame = 10;
-            _is_char_speaking = true;
-            break;
-        case "Estelle":
-            if (current_char_frame < 20 || current_char_frame > 36) current_char_frame = 20;
-            _is_char_speaking = true;
-            break;
-    }
-
-  
-    if (current_char_frame != -1) {
-        draw_sprite_ext(
-            characters,
-            current_char_frame,
-            room_width / 2,
-            room_height + _y_offset,
-            size[_is_char_speaking],
-            size[_is_char_speaking],
-            0,
-            color[_is_char_speaking],
-            1
-        );
+    for (var i = 0; i < array_length(_names); i++)
+    {
+        var _c = characters[$ _names[i]];
+        if (_c.alpha > 0.01)
+        {
+            var _is_char_speaking = (_speaker == _c.speaker_name || _speaker == "Nar");
+            draw_sprite_ext(
+                _c.sprite,
+                _c.frame,
+                _c.x,
+                room_height + _y_offset,
+                size[_is_char_speaking],
+                size[_is_char_speaking],
+                0,
+                color[_is_char_speaking],
+                _c.alpha
+            );
+        }
     }
 
     // Dialogue box
     var _yy = room_height - (_margin_text / 2);
     draw_rectangle_center(room_width / 2, _yy, room_width, _margin_text, false, c_black, 0.5);
 
-    // Dialogue text
-    draw_set_halign(fa_left);
-    draw_text(_margin_text, _yy, text);
+  // Dialogue text
+scribble(text)
+    .starting_format("fnt_bagel", c_white)
+    .align(fa_left, fa_middle)
+    .wrap(room_width - (_margin_text * 2))
+    .draw(_margin_text, _yy);
+	
+if (input_active) {
+    var _box_w = room_width * 0.6;
+    var _box_h = 64;
+    var _box_x = room_width * 0.5;
+    var _box_y = room_height - _margin_text - 90;
+    var _cursor = ((current_time div 500) mod 2 == 0) ? "|" : "";
+
+    draw_rectangle_center(_box_x, _box_y, _box_w, _box_h, false, c_black, 0.8);
+    draw_rectangle_center(_box_x, _box_y, _box_w, _box_h, true, c_white, 1);
+
+    scribble("Name: " + input_buffer + _cursor)
+        .starting_format("fnt_bagel", c_white)
+        .align(fa_left, fa_middle)
+        .wrap(_box_w - 32)
+        .draw(_box_x - (_box_w * 0.5) + 16, _box_y);
+}
 
     // Options
     if (ChatterboxGetOptionCount(chatterbox))
@@ -74,5 +84,3 @@ if (IsChatterbox(chatterbox) && text != undefined)
         }
     }
 }
-
-		

@@ -1,23 +1,96 @@
 /// @desc Initialize chatterbox and set variables
 
-current_char_frame = -1; 
-
-ChatterboxLoadFromFile("test.yarn");
+ChatterboxLoadFromFile("NewFile.yarn");
 ChatterboxAddFunction("bg", background_set_sprite);
 
-ChatterboxAddFunction("char", function(_args) {
-    if (_args[0] == "none") {
-        current_char_frame = -1;
+char_positions = {
+    left: room_width * 0.25,
+    center: room_width * 0.5,
+    right: room_width * 0.75
+};
+
+characters = {
+    estelle: {
+        sprite: spr_estelle, frame: 23, alpha: 0, target_alpha: 0,
+        x: char_positions.left, target_x: char_positions.left,
+        speaker_name: "Estelle",
+        exprs: {
+            sur_talk2: 0, sur2: 1, emb_talk2: 2, emb2: 3, angry_talk2: 4, angry2: 5, neu_talk2: 6, neu2: 7,
+            sur_talk1: 8, sur1: 9, emb_talk1: 10, emb1: 11, angry_talk1: 12, angry1: 13, neu_talk1: 14, neu1: 15,
+            sur_talk: 16, sur: 17, emb_talk: 18, emb: 19, angry_talk: 20, angry: 21, neu_talk: 22, neu: 23
+        }
+    },
+       rei: {
+        sprite: spr_rei, frame: 23, alpha: 0, target_alpha: 0,
+        x: char_positions.center, target_x: char_positions.center,
+        speaker_name: "Rei",
+        exprs: {
+            sof_talk2: 0, sof_smile2: 1, nar_smile2: 2, nar_talk2: 3, nar_neu2: 4, neu_smile2: 5, talk2: 6, neu2: 7,
+            sof_talk1: 8, sof_smile1: 9, nar_smile1: 10, nar_talk1: 11, nar_neu1: 12, neu_smile1: 13, talk1: 14, neu1: 15,
+            sof_talk: 16, sof_smile: 17, nar_smile: 18, nar_talk: 19, nar_neu: 20, neu_smile: 21, talk: 22, neu: 23
+        }
+    },
+
+    noel: {
+        sprite: spr_noel, frame: 8, alpha: 0, target_alpha: 0,
+        x: char_positions.right, target_x: char_positions.right,
+        speaker_name: "Noel",
+        exprs: {
+            huh_talk: 0,
+            neu_talk: 1,
+            ang_frown: 2,
+            ang: 3,
+            huh_frown: 4,
+            huh: 5,
+            confi: 6,
+            neu_frown: 7,
+            neu: 8
+        }
+    }
+
+};
+
+ChatterboxAddFunction("char_show", function(_arr) {
+    var _c = characters[$ _arr[0]];
+    if (is_undefined(_c)) return;
+    _c.frame = _c.exprs[$ _arr[1]] ?? 0;
+    if (array_length(_arr) >= 3) {
+        var _new_x = char_positions[$ _arr[2]] ?? _c.x;
+        _c.x = _new_x;
+        _c.target_x = _new_x;
+    }
+    _c.target_alpha = 1;
+});
+
+ChatterboxAddFunction("char_expr", function(_arr) {
+    var _c = characters[$ _arr[0]];
+    if (is_undefined(_c)) return;
+    _c.frame = _c.exprs[$ _arr[1]] ?? _c.frame;
+});
+
+ChatterboxAddFunction("char_move", function(_arr) {
+    var _c = characters[$ _arr[0]];
+    if (is_undefined(_c)) return;
+    _c.target_x = char_positions[$ _arr[1]] ?? _c.target_x;
+});
+
+ChatterboxAddFunction("char_hide", function(_arr) {
+    if (_arr[0] == "all") {
+        var _names = struct_get_names(characters);
+        for (var i = 0; i < array_length(_names); i++) {
+            characters[$ _names[i]].target_alpha = 0;
+        }
+    } else if (!is_undefined(characters[$ _arr[0]])) {
+        characters[$ _arr[0]].target_alpha = 0;
     }
 });
 
-ChatterboxAddFunction("expr", function(_args) {
-    switch (_args[0]) {
-        case "rei_neutral": current_char_frame = 0;  break;
-        case "rei_happy":   current_char_frame = 1;  break;
-        case "noel_smile":  current_char_frame = 10; break; 
-    }
-});
+input_active = false;
+input_var_name = "player_name";
+input_buffer = "";
+input_max_len = 20;
+
+ChatterboxAddFunction("get_player_input", action_get_player_input);
 
 chatterbox = ChatterboxCreate();
 ChatterboxJump(chatterbox, "Start");
